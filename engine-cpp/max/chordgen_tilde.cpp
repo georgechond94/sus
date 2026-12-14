@@ -10,6 +10,16 @@
 // (a packaged device), else ~/Library/Application Support/sus (a developer install); the
 // user's ratings and favourites always live in the latter (device/paths.hpp, ADR 0030).
 
+// Max's API registers methods by casting them to its generic `method` type. Newer clangs flag
+// every such cast, and a later -Wextra on the command line would undo a -Wno- flag, so the
+// warnings are switched off here, for this file only.
+#if defined(__clang__)
+#pragma clang diagnostic ignored "-Wunknown-warning-option"
+#pragma clang diagnostic ignored "-Wcast-function-type"
+#pragma clang diagnostic ignored "-Wcast-function-type-strict"
+#pragma clang diagnostic ignored "-Wcast-function-type-mismatch"
+#endif
+
 #include <dlfcn.h>
 
 #include <array>

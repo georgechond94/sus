@@ -1375,6 +1375,7 @@ TEST_CASE("ui: thumbs and Keep log the progression with its settings", "[core][u
   res.ratings_jsonl = path;
   CHECK(DeviceCore(res).snapshot().ratings == 3);
   CHECK_FALSE(DeviceCore(resources(false)).rate(1));  // no file configured
+  in.close();  // Windows can't delete an open file
   std::filesystem::remove(path);
 }
 
@@ -1468,6 +1469,7 @@ TEST_CASE("ui: the progression as clip notes and as a MIDI file", "[core][ui]") 
   CHECK(ons == static_cast<int>(notes_full.size()));
   CHECK(offs == ons);
   CHECK(tick == 16 * 480);  // the clip is the whole loop
+  f.close();  // Windows can't delete an open file
   std::filesystem::remove(path);
 }
 
