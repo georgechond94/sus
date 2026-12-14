@@ -1,6 +1,6 @@
 [project]
 name = "chordgen"
-version = "0.0.1"
+version = "0.1.0"
 description = "Chord progression generator: data pipeline, models and evaluation (offline Python side)"
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
