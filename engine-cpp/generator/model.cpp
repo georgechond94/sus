@@ -15,43 +15,53 @@
 #include <dispatch/dispatch.h>
 #define CHORDGEN_HAVE_DISPATCH 1
 #endif
+#if defined(_MSC_VER) && !defined(__clang__)
+// MSVC's parallel algorithms run on the Windows thread pool: no threads of our own to start or
+// join (joining them while Max unloads the DLL could deadlock).
+#include <array>
+#include <execution>
+#define CHORDGEN_HAVE_PAR 1
+#endif
 
 namespace chordgen::gen {
 namespace {
 
-// y[M x N] = x[M x K] * W^T, W stored N x K (PyTorch Linear layout).
-void matmul_t(const float* x, const float* w, float* y, int m, int n, int k) {
-#if CHORDGEN_HAVE_CBLAS
-  cblas_sgemm(CblasRowMajor, CblasNoTrans, CblasTrans, m, n, k, 1.0f, x, k, w, k, 0.0f, y, n);
-#else
-  for (int i = 0; i < m; ++i)
-    for (int j = 0; j < n; ++j) {
-      float acc = 0.0f;
-      const float* xi = x + static_cast<std::ptrdiff_t>(i) * k;
-      const float* wj = w + static_cast<std::ptrdiff_t>(j) * k;
-      for (int t = 0; t < k; ++t) acc += xi[t] * wj[t];
-      y[static_cast<std::ptrdiff_t>(i) * n + j] = acc;
-    }
+// fn(i) for i in [0, n): across cores (libdispatch on macOS, the Windows thread pool with
+// MSVC; each i writes only its own memory), else in order. Worker thread only.
+template <typename F>
+void parallel_for(int n, F&& fn) {
+#if CHORDGEN_HAVE_DISPATCH
+  if (n >= 8) {
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wnullability-extension"
+    dispatch_apply_f(
+        static_cast<std::size_t>(n), DISPATCH_APPLY_AUTO, &fn,
+        [](void* ctx, std::size_t i) { (*static_cast<F*>(ctx))(static_cast<int>(i)); });
+#pragma clang diagnostic pop
+    return;
+  }
+#elif CHORDGEN_HAVE_PAR
+  if (n >= 8) {
+    // At most kChunks tasks, each a contiguous run of i (an index array needs no allocation).
+    static constexpr int kChunks = 64;
+    static constexpr auto ids = [] {
+      std::array<int, kChunks> a{};
+      for (int c = 0; c < kChunks; ++c) a[static_cast<std::size_t>(c)] = c;
+      return a;
+    }();
+    const int chunks = std::min(n, kChunks);
+    std::for_each(std::execution::par, ids.begin(), ids.begin() + chunks, [&](int c) {
+      for (int i = n * c / chunks; i < n * (c + 1) / chunks; ++i) fn(i);
+    });
+    return;
+  }
 #endif
+  for (int i = 0; i < n; ++i) fn(i);
 }
 
-// C[M x N] = A[M x K] * B (B is K x N, or N x K with trans_b), with leading dimensions.
-void gemm(bool trans_b, int m, int n, int k, const float* a, int lda, const float* b, int ldb,
-          float* c, int ldc) {
-#if CHORDGEN_HAVE_CBLAS
-  cblas_sgemm(CblasRowMajor, CblasNoTrans, trans_b ? CblasTrans : CblasNoTrans, m, n, k, 1.0f, a,
-              lda, b, ldb, 0.0f, c, ldc);
-#else
-  for (int i = 0; i < m; ++i)
-    for (int j = 0; j < n; ++j) {
-      float acc = 0.0f;
-      for (int t = 0; t < k; ++t)
-        acc += a[static_cast<std::ptrdiff_t>(i) * lda + t] *
-               (trans_b ? b[static_cast<std::ptrdiff_t>(j) * ldb + t]
-                        : b[static_cast<std::ptrdiff_t>(t) * ldb + j]);
-      c[static_cast<std::ptrdiff_t>(i) * ldc + j] = acc;
-    }
-#endif
+// Whether a fallback matrix product is big enough to be worth spreading across cores.
+[[maybe_unused]] bool worth_parallel(long long flops) {
+  return flops >= 1 << 16;
 }
 
 // Dot product with independent partial sums, so compilers vectorise it without fast-math.
@@ -65,22 +75,54 @@ float dot(const float* a, const float* b, int n) {
   return s;
 }
 
-// fn(i) for i in [0, n): across cores on macOS with clang (each i writes only its own
-// memory), else in order. Worker thread only.
-template <typename F>
-void parallel_for(int n, F&& fn) {
-#if CHORDGEN_HAVE_DISPATCH
-  if (n >= 8) {
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Wnullability-extension"
-    dispatch_apply_f(
-        static_cast<std::size_t>(n), DISPATCH_APPLY_AUTO, &fn,
-        [](void* ctx, std::size_t i) { (*static_cast<F*>(ctx))(static_cast<int>(i)); });
-#pragma clang diagnostic pop
-    return;
-  }
+// y[M x N] = x[M x K] * W^T, W stored N x K (PyTorch Linear layout).
+void matmul_t(const float* x, const float* w, float* y, int m, int n, int k) {
+#if CHORDGEN_HAVE_CBLAS
+  cblas_sgemm(CblasRowMajor, CblasNoTrans, CblasTrans, m, n, k, 1.0f, x, k, w, k, 0.0f, y, n);
+#else
+  // Without BLAS: each output is a dot product of two contiguous rows, which dot() vectorises.
+  // Split over output columns: W's rows are read once per column block, by one core.
+  auto column = [&](int j) {
+    const float* wj = w + static_cast<std::ptrdiff_t>(j) * k;
+    for (int i = 0; i < m; ++i)
+      y[static_cast<std::ptrdiff_t>(i) * n + j] =
+          dot(x + static_cast<std::ptrdiff_t>(i) * k, wj, k);
+  };
+  if (worth_parallel(static_cast<long long>(m) * n * k))
+    parallel_for(n, column);
+  else
+    for (int j = 0; j < n; ++j) column(j);
 #endif
-  for (int i = 0; i < n; ++i) fn(i);
+}
+
+// C[M x N] = A[M x K] * B (B is K x N, or N x K with trans_b), with leading dimensions.
+void gemm(bool trans_b, int m, int n, int k, const float* a, int lda, const float* b, int ldb,
+          float* c, int ldc) {
+#if CHORDGEN_HAVE_CBLAS
+  cblas_sgemm(CblasRowMajor, CblasNoTrans, trans_b ? CblasTrans : CblasNoTrans, m, n, k, 1.0f, a,
+              lda, b, ldb, 0.0f, c, ldc);
+#else
+  // Without BLAS: rows of B^T are dot products; otherwise C's row accumulates rows of B
+  // (i-t-j order), both contiguous inner loops that compilers vectorise.
+  auto row = [&](int i) {
+    const float* ai = a + static_cast<std::ptrdiff_t>(i) * lda;
+    float* ci = c + static_cast<std::ptrdiff_t>(i) * ldc;
+    if (trans_b) {
+      for (int j = 0; j < n; ++j) ci[j] = dot(ai, b + static_cast<std::ptrdiff_t>(j) * ldb, k);
+    } else {
+      std::fill(ci, ci + n, 0.0f);
+      for (int t = 0; t < k; ++t) {
+        const float at = ai[t];
+        const float* bt = b + static_cast<std::ptrdiff_t>(t) * ldb;
+        for (int j = 0; j < n; ++j) ci[j] += at * bt[j];
+      }
+    }
+  };
+  if (worth_parallel(static_cast<long long>(m) * n * k))
+    parallel_for(m, row);
+  else
+    for (int i = 0; i < m; ++i) row(i);
+#endif
 }
 
 // x[i] = exp(x[i]) for n values.
