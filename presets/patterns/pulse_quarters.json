@@ -1,0 +1,29 @@
+{
+ "name": "Pulse quarters",
+ "kind": "hits",
+ "steps_per_bar": 16,
+ "steps": [
+  {
+   "step": 0,
+   "vel": 100,
+   "len": 3.6,
+   "accent": true
+  },
+  {
+   "step": 4,
+   "vel": 84,
+   "len": 3.6
+  },
+  {
+   "step": 8,
+   "vel": 92,
+   "len": 3.6
+  },
+  {
+   "step": 12,
+   "vel": 84,
+   "len": 3.6
+  }
+ ],
+ "bars": 1
+}

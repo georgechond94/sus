@@ -1,0 +1,21 @@
+{
+ "name": "Anticipation",
+ "description": "Chord on 1, then the next chord pushed on the and of 4.",
+ "kind": "hits",
+ "steps_per_bar": 16,
+ "steps": [
+  {
+   "step": 0,
+   "vel": 100,
+   "len": 10
+  },
+  {
+   "step": 14,
+   "vel": 104,
+   "len": 4,
+   "push": true,
+   "accent": true
+  }
+ ],
+ "bars": 1
+}

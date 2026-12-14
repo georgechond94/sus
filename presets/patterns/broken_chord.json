@@ -1,0 +1,33 @@
+{
+ "name": "Broken chord",
+ "description": "Bass, then chord.",
+ "kind": "hits",
+ "steps_per_bar": 16,
+ "steps": [
+  {
+   "step": 0,
+   "voices": "bass",
+   "vel": 96,
+   "len": 4
+  },
+  {
+   "step": 4,
+   "voices": "nobass",
+   "vel": 82,
+   "len": 4
+  },
+  {
+   "step": 8,
+   "voices": "bass",
+   "vel": 90,
+   "len": 4
+  },
+  {
+   "step": 12,
+   "voices": "nobass",
+   "vel": 80,
+   "len": 4
+  }
+ ],
+ "bars": 1
+}

@@ -1,0 +1,61 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    name: Python lint + tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --locked
+      - name: ruff
+        run: uv run ruff check . && uv run ruff format --check .
+      - name: mypy --strict
+        run: uv run mypy
+      - name: clang-format
+        run: uv run clang-format --dry-run --Werror $(git ls-files '*.cpp' '*.hpp')
+      - name: golden fixtures up to date
+        run: uv run python -m ml.core.golden --check
+      - name: pytest
+        run: uv run pytest
+
+  engine:
+    name: C++ engine (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S engine-cpp -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build --config Release --parallel
+      - name: Test
+        run: ctest --test-dir build -C Release --output-on-failure
+
+  max-external:
+    name: Max external (macOS)
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S engine-cpp/max -B build-max -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build-max --parallel
+      - name: Check the bundle
+        run: |
+          B="build-max/sus~.mxo/Contents/MacOS/sus~"
+          lipo -archs "$B" | grep -q "x86_64 arm64"
+          nm -gU "$B" | grep -q " _ext_main$"

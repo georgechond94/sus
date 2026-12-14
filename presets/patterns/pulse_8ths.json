@@ -1,0 +1,49 @@
+{
+ "name": "Pulse 8ths",
+ "kind": "hits",
+ "steps_per_bar": 16,
+ "swing_grid": 8,
+ "steps": [
+  {
+   "step": 0,
+   "vel": 100,
+   "len": 1.8
+  },
+  {
+   "step": 2,
+   "vel": 76,
+   "len": 1.8
+  },
+  {
+   "step": 4,
+   "vel": 88,
+   "len": 1.8
+  },
+  {
+   "step": 6,
+   "vel": 76,
+   "len": 1.8
+  },
+  {
+   "step": 8,
+   "vel": 88,
+   "len": 1.8
+  },
+  {
+   "step": 10,
+   "vel": 76,
+   "len": 1.8
+  },
+  {
+   "step": 12,
+   "vel": 88,
+   "len": 1.8
+  },
+  {
+   "step": 14,
+   "vel": 76,
+   "len": 1.8
+  }
+ ],
+ "bars": 1
+}

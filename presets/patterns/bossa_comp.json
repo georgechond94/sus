@@ -1,0 +1,105 @@
+{
+ "name": "Bossa comp",
+ "description": "Two-bar bossa nova: bass on 1 and the and of 2, chords on the syncopations.",
+ "kind": "hits",
+ "steps_per_bar": 16,
+ "bars": 2,
+ "steps": [
+  {
+   "step": 0,
+   "voices": "bass",
+   "vel": 92,
+   "len": 5
+  },
+  {
+   "step": 6,
+   "voices": "bass",
+   "vel": 92,
+   "len": 2
+  },
+  {
+   "step": 8,
+   "voices": "bass",
+   "vel": 92,
+   "len": 5
+  },
+  {
+   "step": 14,
+   "voices": "bass",
+   "vel": 92,
+   "len": 2
+  },
+  {
+   "step": 16,
+   "voices": "bass",
+   "vel": 92,
+   "len": 5
+  },
+  {
+   "step": 22,
+   "voices": "bass",
+   "vel": 92,
+   "len": 2
+  },
+  {
+   "step": 24,
+   "voices": "bass",
+   "vel": 92,
+   "len": 5
+  },
+  {
+   "step": 30,
+   "voices": "bass",
+   "vel": 92,
+   "len": 2
+  },
+  {
+   "step": 0,
+   "voices": "upper",
+   "vel": 84,
+   "len": 2
+  },
+  {
+   "step": 3,
+   "voices": "upper",
+   "vel": 78,
+   "len": 2
+  },
+  {
+   "step": 6,
+   "voices": "upper",
+   "vel": 80,
+   "len": 2
+  },
+  {
+   "step": 10,
+   "voices": "upper",
+   "vel": 82,
+   "len": 2
+  },
+  {
+   "step": 12,
+   "voices": "upper",
+   "vel": 78,
+   "len": 2
+  },
+  {
+   "step": 19,
+   "voices": "upper",
+   "vel": 80,
+   "len": 2
+  },
+  {
+   "step": 22,
+   "voices": "upper",
+   "vel": 78,
+   "len": 2
+  },
+  {
+   "step": 26,
+   "voices": "upper",
+   "vel": 82,
+   "len": 2
+  }
+ ]
+}

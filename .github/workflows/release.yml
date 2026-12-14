@@ -1,0 +1,72 @@
+name: Release
+
+# Push a version tag (git tag v0.1.0 && git push origin v0.1.0) to build the device and publish
+# a GitHub release with sus-<version>-macos.zip. Run it by hand (Actions > Release > Run
+# workflow) to build and check the zip without publishing.
+#
+# The trained model is not in the repository: it comes from the sus-model-*.tar.gz asset of the
+# release tagged MODEL_TAG (see docs/TRAINING.md). Bump MODEL_TAG when a new model is released.
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+env:
+  MODEL_TAG: model-1
+
+permissions:
+  contents: write
+
+jobs:
+  macos:
+    name: Package (macOS)
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - name: Tools
+        run: |
+          brew list ninja >/dev/null 2>&1 || brew install ninja
+          uv sync --locked
+      - name: Version
+        id: version
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+          else
+            echo "version=$(sed -n 's/^version = "\(.*\)"/\1/p' pyproject.toml)-dev" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Model
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "$MODEL_TAG" --pattern 'sus-model-*.tar.gz' --dir /tmp/model
+          tar -xzf /tmp/model/sus-model-*.tar.gz
+          test -f artifacts/export/model/weights.bin
+      - name: Build the package
+        run: |
+          cmake -S engine-cpp -B engine-cpp/build -G Ninja -DCMAKE_BUILD_TYPE=Release
+          make package VERSION=${{ steps.version.outputs.version }}
+      - name: Check it from a fresh unzip
+        run: make package-check VERSION=${{ steps.version.outputs.version }}
+      - name: Keep the zip (manual runs)
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: sus-${{ steps.version.outputs.version }}-macos
+          path: dist/sus-${{ steps.version.outputs.version }}-macos.zip
+      - name: Publish the release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          zip="dist/sus-${{ steps.version.outputs.version }}-macos.zip"
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" "$zip" --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" "$zip" --title "sus ${{ steps.version.outputs.version }}" \
+              --generate-notes
+          fi

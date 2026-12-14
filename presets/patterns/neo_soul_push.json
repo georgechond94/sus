@@ -1,0 +1,33 @@
+{
+ "name": "Neo-soul lazy push",
+ "description": "Chord on 1, a soft ghost, a hit on the and of 3 and a push a 16th before the bar. Lateness comes from Feel (ADR 0012).",
+ "kind": "hits",
+ "steps_per_bar": 16,
+ "swing_grid": 16,
+ "steps": [
+  {
+   "step": 0,
+   "vel": 92,
+   "len": 5
+  },
+  {
+   "step": 6,
+   "vel": 56,
+   "len": 1.5,
+   "voices": "nobass"
+  },
+  {
+   "step": 10,
+   "vel": 84,
+   "len": 3.5,
+   "voices": "nobass"
+  },
+  {
+   "step": 15,
+   "vel": 96,
+   "len": 2,
+   "push": true
+  }
+ ],
+ "bars": 1
+}

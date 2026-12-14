@@ -1,0 +1,37 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+*.egg-info/
+dist/
+
+# C++ / CMake
+build/
+build-*/
+cmake-build-*/
+compile_commands.json
+.cache/
+
+# Node
+node_modules/
+harness/web/dist/
+
+# Data and models (raw downloads and artefacts never enter git)
+/data/
+/ml/data/raw/
+artifacts/
+runs/
+checkpoints/
+*.parquet
+*.onnx
+*.pt
+ratings.jsonl
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

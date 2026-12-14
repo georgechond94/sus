@@ -1,0 +1,56 @@
+{
+ "name": "House offbeat stabs",
+ "kind": "hits",
+ "steps_per_bar": 16,
+ "steps": [
+  {
+   "step": 0,
+   "voices": "bass",
+   "vel": 104,
+   "len": 1.5
+  },
+  {
+   "step": 2,
+   "voices": "upper",
+   "vel": 100,
+   "len": 1
+  },
+  {
+   "step": 6,
+   "voices": "upper",
+   "vel": 100,
+   "len": 1
+  },
+  {
+   "step": 10,
+   "voices": "upper",
+   "vel": 100,
+   "len": 1
+  },
+  {
+   "step": 14,
+   "voices": "upper",
+   "vel": 100,
+   "len": 1
+  },
+  {
+   "step": 4,
+   "voices": "bass",
+   "vel": 90,
+   "len": 1.5
+  },
+  {
+   "step": 8,
+   "voices": "bass",
+   "vel": 90,
+   "len": 1.5
+  },
+  {
+   "step": 12,
+   "voices": "bass",
+   "vel": 90,
+   "len": 1.5
+  }
+ ],
+ "bars": 1
+}

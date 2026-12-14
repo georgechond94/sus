@@ -1,0 +1,735 @@
+{
+ "description": "Hand-written voicing golden inputs (spec: 50 standard progressions in many styles). Outputs are snapshotted in voicing_snapshot.json.",
+ "progressions": [
+  {
+   "name": "ii-V-I in C",
+   "tonic": 0,
+   "complexity": 3,
+   "styles": [
+    "close",
+    "open",
+    "drop2",
+    "drop3",
+    "drop24",
+    "shell",
+    "rootless_a",
+    "rootless_b",
+    "quartal",
+    "spread",
+    "upper_structure",
+    "auto"
+   ],
+   "chords": [
+    {
+     "degree": 2,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 7,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 0,
+     "quality": "maj7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "ii-V-I with tensions (Dm9 G13 Cmaj9)",
+   "tonic": 0,
+   "complexity": 4,
+   "styles": [
+    "auto",
+    "drop2",
+    "rootless_a",
+    "close"
+   ],
+   "chords": [
+    {
+     "degree": 2,
+     "quality": "min7",
+     "extensions": [
+      "9"
+     ],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 7,
+     "quality": "dom7",
+     "extensions": [
+      "13"
+     ],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 0,
+     "quality": "maj7",
+     "extensions": [
+      "9"
+     ],
+     "bass": null,
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "minor ii-V-i in C (Dm7b5 G7alt Cm6)",
+   "tonic": 0,
+   "complexity": 5,
+   "styles": [
+    "auto",
+    "drop2",
+    "rootless_a",
+    "close"
+   ],
+   "chords": [
+    {
+     "degree": 2,
+     "quality": "m7b5",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 7,
+     "quality": "dom7",
+     "extensions": [
+      "b9",
+      "#9",
+      "b13"
+     ],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 0,
+     "quality": "min6",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "rhythm changes A in Bb",
+   "tonic": 10,
+   "complexity": 4,
+   "styles": [
+    "auto",
+    "drop2",
+    "rootless_a",
+    "close"
+   ],
+   "chords": [
+    {
+     "degree": 0,
+     "quality": "maj6",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 9,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 2,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 7,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 4,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 9,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 2,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 7,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 0,
+     "quality": "maj6",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 0,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 5,
+     "quality": "maj7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 5,
+     "quality": "min6",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 4,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 9,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 2,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 7,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "blues in F, bars 1-8",
+   "tonic": 5,
+   "complexity": 3,
+   "styles": [
+    "auto",
+    "drop2",
+    "rootless_a",
+    "close"
+   ],
+   "chords": [
+    {
+     "degree": 0,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 5,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 0,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 5,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 6,
+     "quality": "dim7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 0,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 9,
+     "quality": "dom7",
+     "extensions": [
+      "#9"
+     ],
+     "bass": null,
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "Autumn Leaves cycle in G minor",
+   "tonic": 7,
+   "complexity": 4,
+   "styles": [
+    "auto",
+    "drop2",
+    "rootless_a",
+    "close"
+   ],
+   "chords": [
+    {
+     "degree": 5,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 10,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 3,
+     "quality": "maj7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 8,
+     "quality": "maj7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 2,
+     "quality": "m7b5",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 7,
+     "quality": "dom7",
+     "extensions": [
+      "b13"
+     ],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 0,
+     "quality": "min6",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "I-V-vi-IV in C",
+   "tonic": 0,
+   "complexity": 1,
+   "styles": [
+    "auto",
+    "drop2",
+    "rootless_a",
+    "close"
+   ],
+   "chords": [
+    {
+     "degree": 0,
+     "quality": "maj",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 7,
+     "quality": "maj",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 9,
+     "quality": "min",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 5,
+     "quality": "maj",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "gospel turnaround in C",
+   "tonic": 0,
+   "complexity": 4,
+   "styles": [
+    "auto",
+    "drop2",
+    "rootless_a",
+    "close"
+   ],
+   "chords": [
+    {
+     "degree": 0,
+     "quality": "maj7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 0,
+     "quality": "dom7",
+     "extensions": [
+      "9"
+     ],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 5,
+     "quality": "maj7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 5,
+     "quality": "min6",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 4,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 9,
+     "quality": "dom7",
+     "extensions": [
+      "b9"
+     ],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 2,
+     "quality": "min7",
+     "extensions": [
+      "9"
+     ],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 7,
+     "quality": "dom7sus4",
+     "extensions": [
+      "9"
+     ],
+     "bass": null,
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "Giant Steps opening in Eb (relative)",
+   "tonic": 3,
+   "complexity": 5,
+   "styles": [
+    "auto",
+    "drop2",
+    "rootless_a",
+    "close"
+   ],
+   "chords": [
+    {
+     "degree": 8,
+     "quality": "maj7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 11,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 4,
+     "quality": "maj7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 7,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 0,
+     "quality": "maj7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 6,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 11,
+     "quality": "dom7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "tritone substitution in C",
+   "tonic": 0,
+   "complexity": 4,
+   "styles": [
+    "auto",
+    "drop2",
+    "rootless_a",
+    "close"
+   ],
+   "chords": [
+    {
+     "degree": 2,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 1,
+     "quality": "dom7",
+     "extensions": [
+      "#11"
+     ],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 0,
+     "quality": "maj7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "descending bass with slash chords in C",
+   "tonic": 0,
+   "complexity": 2,
+   "styles": [
+    "auto",
+    "drop2",
+    "rootless_a",
+    "close"
+   ],
+   "chords": [
+    {
+     "degree": 0,
+     "quality": "maj",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 7,
+     "quality": "maj",
+     "extensions": [],
+     "bass": 11,
+     "duration": null
+    },
+    {
+     "degree": 9,
+     "quality": "min",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 9,
+     "quality": "min",
+     "extensions": [],
+     "bass": 7,
+     "duration": null
+    },
+    {
+     "degree": 5,
+     "quality": "maj",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 7,
+     "quality": "maj",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "So What (D dorian)",
+   "tonic": 2,
+   "complexity": 4,
+   "styles": [
+    "auto",
+    "drop2",
+    "rootless_a",
+    "close"
+   ],
+   "chords": [
+    {
+     "degree": 0,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 0,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 1,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 0,
+     "quality": "min7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "cinematic minor (i bVI bIII bVII)",
+   "tonic": 9,
+   "complexity": 2,
+   "styles": [
+    "auto",
+    "drop2",
+    "rootless_a",
+    "close"
+   ],
+   "chords": [
+    {
+     "degree": 0,
+     "quality": "min",
+     "extensions": [
+      "add9"
+     ],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 8,
+     "quality": "maj7",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 3,
+     "quality": "maj",
+     "extensions": [
+      "add9"
+     ],
+     "bass": null,
+     "duration": null
+    },
+    {
+     "degree": 10,
+     "quality": "maj",
+     "extensions": [],
+     "bass": null,
+     "duration": null
+    }
+   ]
+  }
+ ]
+}

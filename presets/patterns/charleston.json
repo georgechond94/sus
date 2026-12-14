@@ -1,0 +1,20 @@
+{
+ "name": "Charleston",
+ "description": "Beat 1 and the and of 2.",
+ "kind": "hits",
+ "steps_per_bar": 16,
+ "steps": [
+  {
+   "step": 0,
+   "vel": 104,
+   "len": 3,
+   "accent": true
+  },
+  {
+   "step": 6,
+   "vel": 96,
+   "len": 2
+  }
+ ],
+ "bars": 1
+}

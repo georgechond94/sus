@@ -1,0 +1,90 @@
+{
+ "name": "Gospel shout",
+ "description": "Driving 8ths with heavy backbeats.",
+ "kind": "hits",
+ "steps_per_bar": 16,
+ "swing_grid": 8,
+ "steps": [
+  {
+   "step": 0,
+   "voices": "upper",
+   "vel": 86,
+   "len": 1.6,
+   "accent": false
+  },
+  {
+   "step": 2,
+   "voices": "upper",
+   "vel": 86,
+   "len": 1.6,
+   "accent": false
+  },
+  {
+   "step": 4,
+   "voices": "upper",
+   "vel": 112,
+   "len": 1.6,
+   "accent": true
+  },
+  {
+   "step": 6,
+   "voices": "upper",
+   "vel": 86,
+   "len": 1.6,
+   "accent": false
+  },
+  {
+   "step": 8,
+   "voices": "upper",
+   "vel": 86,
+   "len": 1.6,
+   "accent": false
+  },
+  {
+   "step": 10,
+   "voices": "upper",
+   "vel": 86,
+   "len": 1.6,
+   "accent": false
+  },
+  {
+   "step": 12,
+   "voices": "upper",
+   "vel": 112,
+   "len": 1.6,
+   "accent": true
+  },
+  {
+   "step": 14,
+   "voices": "upper",
+   "vel": 86,
+   "len": 1.6,
+   "accent": false
+  },
+  {
+   "step": 0,
+   "voices": "bass",
+   "vel": 104,
+   "len": 3
+  },
+  {
+   "step": 6,
+   "voices": "bass",
+   "vel": 104,
+   "len": 3
+  },
+  {
+   "step": 8,
+   "voices": "bass",
+   "vel": 104,
+   "len": 3
+  },
+  {
+   "step": 14,
+   "voices": "bass",
+   "vel": 104,
+   "len": 3
+  }
+ ],
+ "bars": 1
+}

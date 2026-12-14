@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chordgen.local/schemas/pattern.schema.json",
+  "title": "Rhythm pattern",
+  "description": "A step grid applied to each chord (docs/DESIGN.md 'Rhythm and performance engine'). Steps not listed are rests.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "kind", "steps_per_bar"],
+  "properties": {
+    "name": {"type": "string"},
+    "description": {"type": "string"},
+    "kind": {"enum": ["hits", "sustain", "arp"], "description": "sustain: one hit per chord lasting the whole chord; arp: one note per hit cycling through the chord"},
+    "steps_per_bar": {"enum": [12, 16, 24]},
+    "bars": {"type": "integer", "minimum": 1, "maximum": 2, "default": 1},
+    "swing_grid": {"enum": [8, 16], "default": 8},
+    "strum": {"enum": ["none", "down", "up", "alternate", "random"], "default": "none", "description": "default strum direction for this pattern (the strum knob still sets the time)"},
+    "arp": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "order": {"enum": ["up", "down", "updown", "random", "as_played"]},
+        "octaves": {"type": "integer", "minimum": 1, "maximum": 3, "default": 1},
+        "include_bass": {"type": "boolean", "default": false}
+      },
+      "required": ["order"]
+    },
+    "steps": {
+      "type": "array",
+      "maxItems": 64,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["step"],
+        "properties": {
+          "step": {"type": "integer", "minimum": 0, "maximum": 47},
+          "p": {"type": "number", "minimum": 0, "maximum": 1, "default": 1},
+          "vel": {"type": "integer", "minimum": 1, "maximum": 127, "default": 96},
+          "accent": {"type": "boolean", "default": false},
+          "len": {"type": "number", "exclusiveMinimum": 0, "maximum": 48, "default": 1, "description": "length in steps"},
+          "voices": {"enum": ["all", "upper", "top", "bass", "nobass"], "default": "all"},
+          "tie": {"type": "boolean", "default": false, "description": "hold through the next hit instead of re-striking"},
+          "push": {"type": "boolean", "default": false, "description": "anticipation: this hit already plays the next chord"},
+          "nudge": {"type": "number", "minimum": -0.5, "maximum": 0.5, "default": 0, "description": "fixed timing offset in steps (laid-back feels)"}
+        }
+      }
+    }
+  }
+}

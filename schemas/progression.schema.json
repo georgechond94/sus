@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chordgen.local/schemas/progression.schema.json",
+  "title": "Progression",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["key", "meter", "chords"],
+  "properties": {
+    "key": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tonic", "mode"],
+      "properties": {
+        "tonic": {"type": "integer", "minimum": 0, "maximum": 11, "description": "Pitch class, C = 0"},
+        "mode": {"enum": ["major", "minor", "dorian", "mixolydian", "other"]}
+      }
+    },
+    "meter": {"type": "array", "prefixItems": [{"type": "integer", "minimum": 1}, {"enum": [2, 4, 8, 16]}], "minItems": 2, "maxItems": 2},
+    "chords": {"type": "array", "items": {"$ref": "chord.schema.json"}}
+  }
+}

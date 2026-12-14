@@ -1,0 +1,524 @@
+{
+ "_comment": "Frozen at the end of M8 (ADR 0026): saved sets, automation and MIDI mappings depend on these. Never change or remove an entry. New parameters are appended; an enum may gain options at the end. Defaults are not frozen.",
+ "engine": [
+  {
+   "id": "key",
+   "label": "Key",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 11.0,
+   "options": [
+    "C",
+    "D♭",
+    "D",
+    "E♭",
+    "E",
+    "F",
+    "F♯",
+    "G",
+    "A♭",
+    "A",
+    "B♭",
+    "B"
+   ]
+  },
+  {
+   "id": "mode",
+   "label": "Mode",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 3.0,
+   "options": [
+    "major",
+    "minor",
+    "dorian",
+    "mixolydian"
+   ]
+  },
+  {
+   "id": "style",
+   "label": "Style",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 11.0,
+   "options": [
+    "auto",
+    "pop",
+    "rock",
+    "folk",
+    "jazz",
+    "blues",
+    "soul/r&b",
+    "gospel",
+    "latin",
+    "electronic",
+    "cinematic",
+    "other"
+   ]
+  },
+  {
+   "id": "cplx",
+   "label": "Complexity",
+   "kind": "continuous",
+   "min": 1.0,
+   "max": 5.0,
+   "options": []
+  },
+  {
+   "id": "surprise",
+   "label": "Surprise",
+   "kind": "continuous",
+   "min": 0.0,
+   "max": 100.0,
+   "options": []
+  },
+  {
+   "id": "chords",
+   "label": "Chords",
+   "kind": "int",
+   "min": 1.0,
+   "max": 16.0,
+   "options": []
+  },
+  {
+   "id": "loop",
+   "label": "Loop",
+   "kind": "toggle",
+   "min": 0.0,
+   "max": 1.0,
+   "options": []
+  },
+  {
+   "id": "strength",
+   "label": "Style strength",
+   "kind": "continuous",
+   "min": 1.0,
+   "max": 3.0,
+   "options": []
+  },
+  {
+   "id": "voicing",
+   "label": "Voicing",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 11.0,
+   "options": [
+    "close",
+    "open",
+    "drop 2",
+    "drop 3",
+    "drop 2+4",
+    "shell",
+    "rootless A",
+    "rootless B",
+    "quartal",
+    "spread",
+    "upper structure",
+    "auto"
+   ]
+  },
+  {
+   "id": "voices",
+   "label": "Voices",
+   "kind": "int",
+   "min": 3.0,
+   "max": 6.0,
+   "options": []
+  },
+  {
+   "id": "vdensity",
+   "label": "Voicing density",
+   "kind": "continuous",
+   "min": 0.0,
+   "max": 100.0,
+   "options": []
+  },
+  {
+   "id": "register",
+   "label": "Register",
+   "kind": "int",
+   "min": 48.0,
+   "max": 76.0,
+   "options": []
+  },
+  {
+   "id": "spread",
+   "label": "Spread",
+   "kind": "continuous",
+   "min": 0.0,
+   "max": 100.0,
+   "options": []
+  },
+  {
+   "id": "melodic_top",
+   "label": "Melodic top",
+   "kind": "toggle",
+   "min": 0.0,
+   "max": 1.0,
+   "options": []
+  },
+  {
+   "id": "bass_mode",
+   "label": "Bass",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 4.0,
+   "options": [
+    "root",
+    "alternate",
+    "walking",
+    "pedal",
+    "off"
+   ]
+  },
+  {
+   "id": "bass_channel",
+   "label": "Bass channel",
+   "kind": "int",
+   "min": 1.0,
+   "max": 16.0,
+   "options": []
+  },
+  {
+   "id": "smoothness",
+   "label": "Voice leading",
+   "kind": "continuous",
+   "min": 0.0,
+   "max": 200.0,
+   "options": []
+  },
+  {
+   "id": "root_pos",
+   "label": "Root position",
+   "kind": "toggle",
+   "min": 0.0,
+   "max": 1.0,
+   "options": []
+  },
+  {
+   "id": "bass_inv",
+   "label": "Bass inversions",
+   "kind": "continuous",
+   "min": 0.0,
+   "max": 100.0,
+   "options": []
+  },
+  {
+   "id": "pattern",
+   "label": "Pattern",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 18.0,
+   "options": [
+    "sustain",
+    "pulse quarters",
+    "pulse 8ths",
+    "charleston",
+    "two-feel",
+    "anticipation",
+    "neo-soul push",
+    "house stabs",
+    "reggae skank",
+    "bossa comp",
+    "gospel shout",
+    "broken chord",
+    "arp up",
+    "arp down",
+    "arp up-down",
+    "arp random",
+    "arp as played",
+    "strum 8ths",
+    "strum 16ths"
+   ]
+  },
+  {
+   "id": "harm_rhythm",
+   "label": "Harmonic rhythm",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 3.0,
+   "options": [
+    "even",
+    "long-short",
+    "natural",
+    "custom"
+   ]
+  },
+  {
+   "id": "bars",
+   "label": "Bars",
+   "kind": "int",
+   "min": 0.0,
+   "max": 16.0,
+   "options": []
+  },
+  {
+   "id": "pace",
+   "label": "Pace",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 2.0,
+   "options": [
+    "slow",
+    "medium",
+    "fast"
+   ]
+  },
+  {
+   "id": "swing",
+   "label": "Swing",
+   "kind": "continuous",
+   "min": 50.0,
+   "max": 75.0,
+   "options": []
+  },
+  {
+   "id": "swing_grid",
+   "label": "Swing grid",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 2.0,
+   "options": [
+    "pattern",
+    "8ths",
+    "16ths"
+   ]
+  },
+  {
+   "id": "syncopation",
+   "label": "Push",
+   "kind": "continuous",
+   "min": 0.0,
+   "max": 100.0,
+   "options": []
+  },
+  {
+   "id": "strum",
+   "label": "Strum",
+   "kind": "continuous",
+   "min": 0.0,
+   "max": 120.0,
+   "options": []
+  },
+  {
+   "id": "strum_dir",
+   "label": "Strum direction",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 5.0,
+   "options": [
+    "pattern",
+    "none",
+    "down",
+    "up",
+    "alternate",
+    "random"
+   ]
+  },
+  {
+   "id": "strum_curve",
+   "label": "Strum curve",
+   "kind": "continuous",
+   "min": -1.0,
+   "max": 1.0,
+   "options": []
+  },
+  {
+   "id": "feel",
+   "label": "Feel",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 3.0,
+   "options": [
+    "straight",
+    "laid back",
+    "on top",
+    "pocket"
+   ]
+  },
+  {
+   "id": "feel_amount",
+   "label": "Feel amount",
+   "kind": "continuous",
+   "min": 0.0,
+   "max": 200.0,
+   "options": []
+  },
+  {
+   "id": "humanize",
+   "label": "Humanise",
+   "kind": "continuous",
+   "min": 0.0,
+   "max": 25.0,
+   "options": []
+  },
+  {
+   "id": "humanize_vel",
+   "label": "Humanise velocity",
+   "kind": "continuous",
+   "min": 0.0,
+   "max": 20.0,
+   "options": []
+  },
+  {
+   "id": "velocity",
+   "label": "Velocity",
+   "kind": "int",
+   "min": 1.0,
+   "max": 127.0,
+   "options": []
+  },
+  {
+   "id": "accent",
+   "label": "Accent",
+   "kind": "int",
+   "min": 0.0,
+   "max": 40.0,
+   "options": []
+  },
+  {
+   "id": "dynamics",
+   "label": "Dynamics",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 3.0,
+   "options": [
+    "flat",
+    "build",
+    "swell",
+    "fade"
+   ]
+  },
+  {
+   "id": "gate",
+   "label": "Gate",
+   "kind": "continuous",
+   "min": 5.0,
+   "max": 100.0,
+   "options": []
+  },
+  {
+   "id": "legato",
+   "label": "Legato",
+   "kind": "toggle",
+   "min": 0.0,
+   "max": 1.0,
+   "options": []
+  },
+  {
+   "id": "density",
+   "label": "Density",
+   "kind": "continuous",
+   "min": 0.0,
+   "max": 100.0,
+   "options": []
+  },
+  {
+   "id": "variation",
+   "label": "Variation",
+   "kind": "continuous",
+   "min": 0.0,
+   "max": 100.0,
+   "options": []
+  },
+  {
+   "id": "pedal",
+   "label": "Sustain pedal",
+   "kind": "toggle",
+   "min": 0.0,
+   "max": 1.0,
+   "options": []
+  },
+  {
+   "id": "play_mode",
+   "label": "Play mode",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 4.0,
+   "options": [
+    "slot",
+    "any-key",
+    "sequencer",
+    "follow",
+    "progression"
+   ]
+  },
+  {
+   "id": "slot_layout",
+   "label": "Slot keys",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 1.0,
+   "options": [
+    "chromatic",
+    "white keys"
+   ]
+  },
+  {
+   "id": "latch",
+   "label": "Latch",
+   "kind": "toggle",
+   "min": 0.0,
+   "max": 1.0,
+   "options": []
+  },
+  {
+   "id": "vel_target",
+   "label": "Velocity shapes",
+   "kind": "enum",
+   "min": 0.0,
+   "max": 2.0,
+   "options": [
+    "off",
+    "spread",
+    "brightness"
+   ]
+  },
+  {
+   "id": "mod_depth",
+   "label": "Mod wheel tension",
+   "kind": "continuous",
+   "min": 0.0,
+   "max": 100.0,
+   "options": []
+  },
+  {
+   "id": "bend",
+   "label": "Pitch bend reharm",
+   "kind": "toggle",
+   "min": 0.0,
+   "max": 1.0,
+   "options": []
+  },
+  {
+   "id": "key_zones",
+   "label": "Key zones",
+   "kind": "toggle",
+   "min": 0.0,
+   "max": 1.0,
+   "options": []
+  }
+ ],
+ "device_only": [
+  {
+   "varname": "chordgen_state",
+   "name": "chordgen state"
+  },
+  {
+   "varname": "generate",
+   "name": "Generate"
+  },
+  {
+   "varname": "reroll",
+   "name": "Re-roll"
+  },
+  {
+   "varname": "roman_first",
+   "name": "Roman first"
+  },
+  {
+   "varname": "tabs",
+   "name": "Panel tab"
+  }
+ ]
+}

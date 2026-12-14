@@ -1,0 +1,11920 @@
+[
+{
+"n": 1,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": null,
+"bars": 1,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 1,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": "fast",
+"bars": 1,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 1,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": "medium",
+"bars": 1,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 1,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": "slow",
+"bars": 1,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 1,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": "unknown",
+"bars": 1,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 1,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": null,
+"bars": 1,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 1,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": "fast",
+"bars": 1,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 1,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": "medium",
+"bars": 1,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 1,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": "slow",
+"bars": 1,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 1,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": "unknown",
+"bars": 1,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 1,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 1,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 2,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+1,
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16,
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 2,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 2,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+1,
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16,
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 2,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 2,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 2,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+1,
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16,
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 2,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 2,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+1,
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+16,
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 2,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+3,
+4
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+48,
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 2,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 2,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 2,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 1,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": null
+},
+{
+"n": 3,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2,
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32,
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": null,
+"bars": 3,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+3
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 2,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "fast",
+"bars": 3,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+3
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 2,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2,
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32,
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "medium",
+"bars": 3,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+3
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 2,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "slow",
+"bars": 3,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+3
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 2,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "unknown",
+"bars": 3,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+3
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 2,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2,
+3,
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32,
+48,
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": null,
+"bars": 3,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+3
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 2,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "fast",
+"bars": 3,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+3
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 2,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2,
+3,
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32,
+48,
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "medium",
+"bars": 3,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+3
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 2,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+5,
+6
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+80,
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "slow",
+"bars": 3,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+3
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 2,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+3
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "unknown",
+"bars": 3,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+3
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 3,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 3,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 2,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2,
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32,
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 3,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 3,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2,
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32,
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 3,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 3,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 3,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2,
+3,
+4,
+5
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32,
+48,
+64,
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 3,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+1
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+16
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 3,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2,
+3,
+4,
+5
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32,
+48,
+64,
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 3,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+6,
+7,
+8
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+96,
+112,
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 3,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 4,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 4,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 3,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": null,
+"bars": 5,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+5
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 4,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "fast",
+"bars": 5,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+5
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 4,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "medium",
+"bars": 5,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+5
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 4,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "slow",
+"bars": 5,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+5
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 4,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "unknown",
+"bars": 5,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+5
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 4,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+3,
+4,
+5,
+6,
+7
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48,
+64,
+80,
+96,
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": null,
+"bars": 5,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+5
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 4,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "fast",
+"bars": 5,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+5
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 4,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+3,
+4,
+5,
+6,
+7
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48,
+64,
+80,
+96,
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "medium",
+"bars": 5,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+5
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 4,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+8,
+9,
+10
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+128,
+144,
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "slow",
+"bars": 5,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+5
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 4,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+5
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "unknown",
+"bars": 5,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+5
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 5,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 5,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 4,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+4,
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64,
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": null,
+"bars": 6,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+6
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 5,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "fast",
+"bars": 6,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+6
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 5,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+4,
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64,
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "medium",
+"bars": 6,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+6
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 5,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "slow",
+"bars": 6,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+6
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 5,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "unknown",
+"bars": 6,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+6
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 5,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+3,
+4,
+5,
+6,
+7,
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48,
+64,
+80,
+96,
+112,
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": null,
+"bars": 6,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+6
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 5,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "fast",
+"bars": 6,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+6
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 5,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+3,
+4,
+5,
+6,
+7,
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48,
+64,
+80,
+96,
+112,
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "medium",
+"bars": 6,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+6
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 5,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+9,
+10,
+11,
+12
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+144,
+160,
+176,
+192
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "slow",
+"bars": 6,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+6
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 5,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+6
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "unknown",
+"bars": 6,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+6
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 6,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 6,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 5,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+4,
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64,
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": null,
+"bars": 7,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+7
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 6,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "fast",
+"bars": 7,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+7
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 6,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+4,
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64,
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "medium",
+"bars": 7,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+7
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 6,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "slow",
+"bars": 7,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+7
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 6,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "unknown",
+"bars": 7,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+7
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 6,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64,
+80,
+96,
+112,
+128,
+144,
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": null,
+"bars": 7,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+7
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 6,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+2,
+3
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32,
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "fast",
+"bars": 7,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+7
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 6,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64,
+80,
+96,
+112,
+128,
+144,
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "medium",
+"bars": 7,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+7
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 6,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+11,
+12,
+13,
+14
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+176,
+192,
+208,
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "slow",
+"bars": 7,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+7
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 6,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+7
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "unknown",
+"bars": 7,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+7
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 7,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 7,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 6,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+4,
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64,
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": null,
+"bars": 8,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 7,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "fast",
+"bars": 8,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 7,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+4,
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64,
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "medium",
+"bars": 8,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 7,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "slow",
+"bars": 8,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 7,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "unknown",
+"bars": 8,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 7,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64,
+80,
+96,
+112,
+128,
+144,
+160,
+176
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": null,
+"bars": 8,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 7,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+2,
+3
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32,
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "fast",
+"bars": 8,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 7,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+64,
+80,
+96,
+112,
+128,
+144,
+160,
+176
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "medium",
+"bars": 8,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 7,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+12,
+13,
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+192,
+208,
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "slow",
+"bars": 8,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 7,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "unknown",
+"bars": 8,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 8,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 4
+}
+},
+{
+"n": 8,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 7,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": null,
+"bars": 9,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+9
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+144
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 8,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "fast",
+"bars": 9,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+9
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+144
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 8,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "medium",
+"bars": 9,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+9
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+144
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 8,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "slow",
+"bars": 9,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+9
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+144
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 8,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "unknown",
+"bars": 9,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+9
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+144
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 9,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 8,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80,
+96,
+112,
+128,
+144,
+160,
+176,
+192,
+208
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": null,
+"bars": 9,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+9
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+144
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 8,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+3,
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48,
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "fast",
+"bars": 9,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+9
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+144
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 8,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80,
+96,
+112,
+128,
+144,
+160,
+176,
+192,
+208
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "medium",
+"bars": 9,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+9
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+144
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 8,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "slow",
+"bars": 9,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+9
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+144
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 8,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+9
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+144
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "unknown",
+"bars": 9,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+9
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+144
+],
+"min_duration": 4
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 9,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 9,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 8,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": null,
+"bars": 10,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+10
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 9,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "fast",
+"bars": 10,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+10
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 9,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "medium",
+"bars": 10,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+10
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 9,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "slow",
+"bars": 10,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+10
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 9,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "unknown",
+"bars": 10,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+10
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 10,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 9,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80,
+96,
+112,
+128,
+144,
+160,
+176,
+192,
+208,
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": null,
+"bars": 10,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+10
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 9,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+3,
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48,
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "fast",
+"bars": 10,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+10
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 9,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+80,
+96,
+112,
+128,
+144,
+160,
+176,
+192,
+208,
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "medium",
+"bars": 10,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+10
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 9,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+15,
+16
+],
+"plan": {
+"hrhy": "slow",
+"totals": [
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "slow",
+"bars": 10,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+10
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 9,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+10
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "unknown",
+"bars": 10,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+10
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+160
+],
+"min_duration": 4
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 10,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 10,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 9,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+8,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": null,
+"bars": 11,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+11
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+176
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 10,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "fast",
+"bars": 11,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+11
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+176
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 10,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+8,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "medium",
+"bars": 11,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+11
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+176
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 10,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "slow",
+"bars": 11,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+11
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+176
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 10,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+8
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "unknown",
+"bars": 11,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+11
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+176
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 11,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 10,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96,
+112,
+128,
+144,
+160,
+176,
+192,
+208,
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": null,
+"bars": 11,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+11
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+176
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 10,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+3,
+4,
+5
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48,
+64,
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "fast",
+"bars": 11,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+11
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+176
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 10,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96,
+112,
+128,
+144,
+160,
+176,
+192,
+208,
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "medium",
+"bars": 11,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+11
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+176
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 10,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "slow",
+"bars": 11,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+11
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+176
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 10,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+11
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+176
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "unknown",
+"bars": 11,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+11
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+176
+],
+"min_duration": 4
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 11,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 11,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 10,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+8,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": null,
+"bars": 12,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+12
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+192
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 11,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "fast",
+"bars": 12,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+12
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+192
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 11,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+8,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "medium",
+"bars": 12,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+12
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+192
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 11,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "slow",
+"bars": 12,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+12
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+192
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 11,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "unknown",
+"bars": 12,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+12
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+192
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 12,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 11,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96,
+112,
+128,
+144,
+160,
+176,
+192,
+208,
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": null,
+"bars": 12,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+12
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+192
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 11,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+3,
+4,
+5
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48,
+64,
+80
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "fast",
+"bars": 12,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+12
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+192
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 11,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+96,
+112,
+128,
+144,
+160,
+176,
+192,
+208,
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "medium",
+"bars": 12,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+12
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+192
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 11,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "slow",
+"bars": 12,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+12
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+192
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 11,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+12
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+192
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "unknown",
+"bars": 12,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+12
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+192
+],
+"min_duration": 4
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 12,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 12,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 11,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+8,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": null,
+"bars": 13,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+13
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+208
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 12,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "fast",
+"bars": 13,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+13
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+208
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 12,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+8,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "medium",
+"bars": 13,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+13
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+208
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 12,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "slow",
+"bars": 13,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+13
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+208
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 12,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "unknown",
+"bars": 13,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+13
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+208
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 13,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 12,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112,
+128,
+144,
+160,
+176,
+192,
+208,
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": null,
+"bars": 13,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+13
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+208
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 12,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+4,
+5,
+6
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+64,
+80,
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "fast",
+"bars": 13,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+13
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+208
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 12,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112,
+128,
+144,
+160,
+176,
+192,
+208,
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "medium",
+"bars": 13,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+13
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+208
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 12,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "slow",
+"bars": 13,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+13
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+208
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 12,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+13
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+208
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "unknown",
+"bars": 13,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+13
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+208
+],
+"min_duration": 4
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 13,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 13,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 12,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+8,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": null,
+"bars": 14,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+14
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 13,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "fast",
+"bars": 14,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+14
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 13,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+8,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "medium",
+"bars": 14,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+14
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 13,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "slow",
+"bars": 14,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+14
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 13,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "unknown",
+"bars": 14,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+14
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 13,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112,
+128,
+144,
+160,
+176,
+192,
+208,
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": null,
+"bars": 14,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+14
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 13,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+4,
+5,
+6
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+64,
+80,
+96
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "fast",
+"bars": 14,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+14
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 13,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+112,
+128,
+144,
+160,
+176,
+192,
+208,
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "medium",
+"bars": 14,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+14
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 13,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "slow",
+"bars": 14,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+14
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 13,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+14
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "unknown",
+"bars": 14,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+14
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+224
+],
+"min_duration": 4
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 14,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 14,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 13,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+8,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": null,
+"bars": 15,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+15
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+240
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 14,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "fast",
+"bars": 15,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+15
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+240
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 14,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+8,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "medium",
+"bars": 15,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+15
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+240
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 14,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "slow",
+"bars": 15,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+15
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+240
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 14,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "unknown",
+"bars": 15,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+15
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+240
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 14,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+144,
+160,
+176,
+192,
+208,
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": null,
+"bars": 15,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+15
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+240
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 14,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+4,
+5,
+6,
+7
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+64,
+80,
+96,
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "fast",
+"bars": 15,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+15
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+240
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 14,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+144,
+160,
+176,
+192,
+208,
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "medium",
+"bars": 15,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+15
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+240
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 14,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "slow",
+"bars": 15,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+15
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+240
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 14,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+15
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+240
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "unknown",
+"bars": 15,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+15
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+240
+],
+"min_duration": 4
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 15,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 15,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 14,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": null,
+"bars": null,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+8,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": null,
+"bars": 16,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": null,
+"bars": 2,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": null,
+"bars": 4,
+"generated": 15,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "fast",
+"bars": null,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+64
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "fast",
+"bars": 16,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "fast",
+"bars": 2,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "fast",
+"bars": 4,
+"generated": 15,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "medium",
+"bars": null,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+8,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "medium",
+"bars": 16,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "medium",
+"bars": 2,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "medium",
+"bars": 4,
+"generated": 15,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "slow",
+"bars": null,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "slow",
+"bars": 16,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "slow",
+"bars": 2,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "slow",
+"bars": 4,
+"generated": 15,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "unknown",
+"bars": null,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "unknown",
+"bars": 16,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "unknown",
+"bars": 2,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": true,
+"pace": "unknown",
+"bars": 4,
+"generated": 15,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": null,
+"bars": null,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+144,
+160,
+176,
+192,
+208,
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": null,
+"bars": 16,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": null,
+"bars": 2,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": null,
+"bars": 4,
+"generated": 15,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "fast",
+"bars": null,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+4,
+5,
+6,
+7
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+64,
+80,
+96,
+112
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "fast",
+"bars": 16,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "fast",
+"bars": 2,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "fast",
+"bars": 4,
+"generated": 15,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "medium",
+"bars": null,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+128,
+144,
+160,
+176,
+192,
+208,
+224,
+240,
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "medium",
+"bars": 16,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "medium",
+"bars": 2,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "medium",
+"bars": 4,
+"generated": 15,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "slow",
+"bars": null,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "slow",
+"bars": 16,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "slow",
+"bars": 2,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "slow",
+"bars": 4,
+"generated": 15,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "unknown",
+"bars": null,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "unknown",
+"bars": 16,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+16
+],
+"plan": {
+"hrhy": "medium",
+"totals": [
+256
+],
+"min_duration": 4
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "unknown",
+"bars": 2,
+"generated": 16,
+"locked_sum": 0,
+"choices": [
+2
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+32
+],
+"min_duration": 2
+}
+},
+{
+"n": 16,
+"loop": false,
+"pace": "unknown",
+"bars": 4,
+"generated": 15,
+"locked_sum": 16,
+"choices": [
+4
+],
+"plan": {
+"hrhy": "fast",
+"totals": [
+48
+],
+"min_duration": 2
+}
+}
+]

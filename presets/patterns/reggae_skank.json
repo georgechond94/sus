@@ -1,0 +1,35 @@
+{
+ "name": "Reggae skank",
+ "description": "Short upbeat chords on 2 and 4.",
+ "kind": "hits",
+ "steps_per_bar": 16,
+ "steps": [
+  {
+   "step": 0,
+   "voices": "bass",
+   "vel": 100,
+   "len": 5
+  },
+  {
+   "step": 4,
+   "voices": "upper",
+   "vel": 96,
+   "len": 0.8,
+   "accent": true
+  },
+  {
+   "step": 10,
+   "voices": "bass",
+   "vel": 84,
+   "len": 2
+  },
+  {
+   "step": 12,
+   "voices": "upper",
+   "vel": 96,
+   "len": 0.8,
+   "accent": true
+  }
+ ],
+ "bars": 1
+}

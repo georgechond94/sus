@@ -1,0 +1,52 @@
+{
+ "name": "Arp as-played",
+ "kind": "arp",
+ "steps_per_bar": 16,
+ "arp": {
+  "order": "as_played",
+  "include_bass": true
+ },
+ "steps": [
+  {
+   "step": 0,
+   "vel": 96,
+   "len": 1.8
+  },
+  {
+   "step": 2,
+   "vel": 80,
+   "len": 1.8
+  },
+  {
+   "step": 4,
+   "vel": 96,
+   "len": 1.8
+  },
+  {
+   "step": 6,
+   "vel": 80,
+   "len": 1.8
+  },
+  {
+   "step": 8,
+   "vel": 96,
+   "len": 1.8
+  },
+  {
+   "step": 10,
+   "vel": 80,
+   "len": 1.8
+  },
+  {
+   "step": 12,
+   "vel": 96,
+   "len": 1.8
+  },
+  {
+   "step": 14,
+   "vel": 80,
+   "len": 1.8
+  }
+ ],
+ "bars": 1
+}

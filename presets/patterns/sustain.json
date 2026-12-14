@@ -1,0 +1,13 @@
+{
+ "name": "Sustain",
+ "description": "One hit per chord, held for the whole chord.",
+ "kind": "sustain",
+ "steps_per_bar": 16,
+ "steps": [
+  {
+   "step": 0,
+   "vel": 90
+  }
+ ],
+ "bars": 1
+}

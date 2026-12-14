@@ -1,0 +1,18 @@
+{
+  "description": "Reranker weights (docs/DESIGN.md 'Reranker score'). Features are normalised to 0..1; negative weights are penalties. Refit from ratings.jsonl once there are 200+ ratings (M9).",
+  "weights": {
+    "loglik": 1.0,
+    "voice_leading": -0.6,
+    "tension_arc": 0.5,
+    "loop_closure": 0.8,
+    "complexity_match": 0.8,
+    "surprise_match": 0.6,
+    "variety": 0.4,
+    "cliche": -0.5,
+    "memorised": -1.0,
+    "session_history": -0.4
+  },
+  "sampling": {"candidates": 64, "temperature": 0.9, "top_p": 0.9, "twist_temperature": 1.4, "extra_rounds": 3},
+  "surprise": {"band_low": 3.0, "band_high": 6.0, "resolution_median": 1.5, "note": "replaced by percentiles of real validation chords under the trained model (ml.eval.calibrate)"},
+  "complexity_targets": [0.0, 0.25, 0.55, 0.95, 1.8]
+}

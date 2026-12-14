@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chordgen.local/schemas/chord.schema.json",
+  "title": "Chord",
+  "description": "Canonical key-relative chord (docs/DESIGN.md 'Chord representation', ADR 0002). Extensions are listed in canonical order.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["degree", "quality", "extensions", "bass", "duration"],
+  "properties": {
+    "degree": {"type": "integer", "minimum": 0, "maximum": 11, "description": "Root, in semitones above the key's tonic"},
+    "quality": {"enum": ["maj", "min", "dim", "aug", "sus2", "sus4", "dom7", "maj7", "min7", "m7b5", "dim7", "minmaj7", "maj6", "min6", "power", "dom7sus4"]},
+    "extensions": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"enum": ["b9", "9", "#9", "11", "#11", "b13", "13", "add9", "add11"]}
+    },
+    "bass": {"type": ["integer", "null"], "minimum": 0, "maximum": 11, "description": "Bass degree when it is not the root; null for root position"},
+    "duration": {"type": ["integer", "null"], "minimum": 1, "description": "Length in 16th notes; null when unknown"}
+  }
+}

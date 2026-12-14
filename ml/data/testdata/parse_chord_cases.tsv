@@ -1,0 +1,293 @@
+# dialect	corpus	symbol	expected (absolute root, quality, [extensions], /bass)
+ireal	ireal-pro	G	G maj
+ireal	ireal-pro	G7	G dom7
+ireal	ireal-pro	NC	N
+ireal	ireal-pro	C^7	C maj7
+ireal	ireal-pro	Bb-7	Bb min7
+ireal	ireal-pro	F#-	F# min
+ireal	ireal-pro	C6	C maj6
+ireal	ireal-pro	G/B	G maj /B
+ireal	ireal-pro	F^	F maj7
+ireal	ireal-pro	D/F#	D maj /F#
+ireal	ireal-pro	D7b9	D dom7 [b9]
+ireal	ireal-pro	D9	D dom7 [9]
+ireal	ireal-pro	C/E	C maj /E
+ireal	ireal-pro	F/A	F maj /A
+ireal	ireal-pro	A/C#	A maj /C#
+ireal	ireal-pro	Ah7	A m7b5
+ireal	ireal-pro	E/G#	E maj /Ab
+ireal	ireal-pro	C/G	C maj /G
+ireal	ireal-pro	Bh	B m7b5
+ireal	ireal-pro	G13	G dom7 [13]
+ireal	ireal-pro	G7sus	G dom7sus4
+ireal	ireal-pro	Bb/D	Bb maj /D
+ireal	ireal-pro	F/C	F maj /C
+ireal	ireal-pro	C^9	C maj7 [9]
+ireal	ireal-pro	C69	C maj6 [add9]
+ireal	ireal-pro	D7#9	D dom7 [#9]
+ireal	ireal-pro	Gsus	G sus4
+ireal	ireal-pro	G7#5	G dom7 [b13]
+ireal	ireal-pro	Bb-6	Bb min6
+ireal	ireal-pro	F#o	F# dim
+ireal	ireal-pro	Bb/F	Bb maj /F
+ireal	ireal-pro	B/D#	B maj /Eb
+ireal	ireal-pro	Bo7	B dim7
+ireal	ireal-pro	C-11	C min7 [11]
+ireal	ireal-pro	B-7b5	B m7b5
+ireal	ireal-pro	Eb-9	Eb min7 [9]
+ireal	ireal-pro	G5	G power
+ireal	ireal-pro	D9sus	D dom7sus4 [9]
+ireal	ireal-pro	Cadd9	C maj [add9]
+ireal	ireal-pro	D7/F#	D dom7 /F#
+ireal	ireal-pro	Eb/Bb	Eb maj /Bb
+ireal	ireal-pro	A7/C#	A dom7 /C#
+ireal	ireal-pro	F#-7b5	F# m7b5
+ireal	ireal-pro	E7/G#	E dom7 /Ab
+ireal	ireal-pro	G7/B	G dom7 /B
+ireal	ireal-pro	G-7/C	G min7 /C
+ireal	ireal-pro	G7alt	G dom7 [b9,#9,b13]
+ireal	ireal-pro	A7/E	A dom7 /E
+ireal	ireal-pro	D7/A	D dom7 /A
+ireal	ireal-pro	C+	C aug
+ireal	ireal-pro	A-7/G	A min7 /G
+ireal	ireal-pro	A7b13	A dom7 [b13]
+ireal	ireal-pro	Ab/Eb	Ab maj /Eb
+ireal	ireal-pro	F#-11	F# min7 [11]
+ireal	ireal-pro	Bb-^7	Bb minmaj7
+ireal	ireal-pro	F#/A#	F# maj /Bb
+ireal	ireal-pro	G7/D	G dom7 /D
+ireal	ireal-pro	C^7#11	C maj7 [#11]
+ireal	ireal-pro	Ab7#11	Ab dom7 [#11]
+ireal	ireal-pro	C-7/Bb	C min7 /Bb
+ireal	ireal-pro	G-7/F	G min7 /F
+ireal	ireal-pro	Db/Ab	C# maj /Ab
+ireal	ireal-pro	C2	C maj [add9]
+ireal	ireal-pro	A13b9	A dom7 [b9,13]
+ireal	ireal-pro	F-7/Eb	F min7 /Eb
+ireal	ireal-pro	C13sus	C dom7sus4 [13]
+ireal	ireal-pro	Ab13#11	Ab dom7 [#11,13]
+ireal	ireal-pro	B7/D#	B dom7 /Eb
+ireal	ireal-pro	A7#9#5	A dom7 [#9,b13]
+ireal	ireal-pro	C^7/G	C maj7 /G
+harte	real-book	C:maj	C maj
+harte	real-book	G:7	G dom7
+harte	real-book	D:min7	D min7
+harte	real-book	A:min	A min
+harte	real-book	C:maj7	C maj7
+harte	real-book	F:maj6	F maj6
+harte	real-book	C:9	C dom7 [9]
+harte	real-book	B:dim	B dim
+harte	real-book	A:hdim	A m7b5
+harte	real-book	D:7(b9)	D dom7 [b9]
+harte	real-book	G:maj(b7,9,11,13)	G dom7 [11,13]
+harte	real-book	F:min6	F min6
+harte	real-book	G:sus4(b7)	G dom7sus4
+harte	real-book	G:aug(b7)	G dom7 [b13]
+harte	real-book	D:min9	D min7 [9]
+harte	real-book	F:maj/3	F maj /A
+harte	real-book	C:maj/5	C maj /G
+harte	real-book	C:6(9)	C maj6 [add9]
+harte	real-book	C:aug	C aug
+harte	real-book	D:7(s9)	D dom7 [#9]
+harte	real-book	E:min(b7,9,11)	E min7 [11]
+harte	real-book	F:sus4(b7,9)	F dom7sus4 [9]
+harte	real-book	G:7(s5,*5)	G dom7 [b13]
+harte	real-book	F:maj9	F maj7 [9]
+harte	real-book	A:sus4	A sus4
+harte	real-book	G:7(s5,*5,b9)	G dom7 [b9,b13]
+harte	real-book	G:7/3	G dom7 /B
+harte	real-book	G:maj/2	G maj /A
+harte	real-book	E:7/5	E dom7 /B
+harte	real-book	G:min7/4	G min7 /C
+harte	real-book	A:min/b7	A min /G
+harte	real-book	A:7(b5,*5)	A dom7 [#11]
+harte	real-book	C:min7/b7	C min7 /Bb
+harte	real-book	G:maj(b7,b9,11,13)	G dom7 [b9,11,13]
+harte	real-book	Bb:min(7)	Bb minmaj7
+harte	real-book	C:min/b3	C min /Eb
+harte	real-book	Db:9(s11)	C# dom7 [9,#11]
+harte	real-book	C:7/b7	C dom7 /Bb
+harte	real-book	G:min(s5,*5)	G min [b13]
+harte	real-book	C:maj(2,*3)	C sus2
+harte	real-book	D:7(s9,s11,b13)	D dom7 [#9,#11,b13]
+harte	real-book	C:7(s5,*5,s9)	C dom7 [#9,b13]
+harte	real-book	F:maj6/5	F maj6 /C
+harte	real-book	F:min(6,9)	F min6 [add9]
+harte	real-book	C:maj/b7	C maj /Bb
+harte	real-book	F:min/5	F min /C
+harte	real-book	G:min7/5	G min7 /D
+harte	real-book	C:maj/7	C maj /B
+harte	real-book	G:maj/6	G maj /E
+harte	real-book	G:aug(b7,9)	G dom7 [9,b13]
+harte	real-book	D:min6/6	D min6 /B
+harte	real-book	Bb:7(s11)	Bb dom7 [#11]
+harte	real-book	C:maj7/5	C maj7 /G
+harte	real-book	C:maj6/3	C maj6 /E
+harte	real-book	G:(1,4,5,b7,9,11,13)	G dom7sus4 [11,13]
+harte	real-book	F:min6/5	F min6 /C
+harte	real-book	D:maj/b6	D maj /Bb
+harte	real-book	B:9(b5,*5)	B dom7 [9,#11]
+harte	billboard	N	N
+harte	billboard	G:5	G power
+harte	billboard	E:1/1	E power
+harte	billboard	G:maj(9)	G maj [add9]
+harte	billboard	Ab:7(#9)	Ab dom7 [#9]
+harte	billboard	A:11	A dom7 [11]
+harte	billboard	C:maj/4	C maj /F
+harte	billboard	A:min/4	A min /D
+harte	billboard	Eb:13	Eb dom7 [13]
+harte	billboard	X	N
+harte	billboard	A:min/6	A min /F#
+harte	billboard	A:5(b7)	A dom7
+harte	billboard	Eb:min11	Eb min7 [11]
+harte	billboard	A:sus2	A sus2
+harte	billboard	G:sus4(9)	G sus4 [add9]
+harte	billboard	A:min7/6	A min7 /F#
+harte	billboard	A:min(11)	A min [add11]
+chordonomicon	chordonomicon	G	G maj
+chordonomicon	chordonomicon	Amin	A min
+chordonomicon	chordonomicon	A7	A dom7
+chordonomicon	chordonomicon	Emin7	E min7
+chordonomicon	chordonomicon	Cadd9	C maj [add9]
+chordonomicon	chordonomicon	D/Fs	D maj /F#
+chordonomicon	chordonomicon	Fmaj7	F maj7
+chordonomicon	chordonomicon	G/B	G maj /B
+chordonomicon	chordonomicon	Ano3d	A power
+chordonomicon	chordonomicon	Dsus4	D sus4
+chordonomicon	chordonomicon	C/G	C maj /G
+chordonomicon	chordonomicon	Dsus2	D sus2
+chordonomicon	chordonomicon	C/E	C maj /E
+chordonomicon	chordonomicon	Gadd13	G maj6
+chordonomicon	chordonomicon	A/Cs	A maj /C#
+chordonomicon	chordonomicon	E/Gs	E maj /Ab
+chordonomicon	chordonomicon	D/A	D maj /A
+chordonomicon	chordonomicon	C9	C dom7 [9]
+chordonomicon	chordonomicon	G/D	G maj /D
+chordonomicon	chordonomicon	A7sus4	A dom7sus4
+chordonomicon	chordonomicon	F/C	F maj /C
+chordonomicon	chordonomicon	Amin/G	A min /G
+chordonomicon	chordonomicon	B/Ds	B maj /Eb
+chordonomicon	chordonomicon	Dadd11	D maj [add11]
+chordonomicon	chordonomicon	Emin9	E min7 [9]
+chordonomicon	chordonomicon	Emin/B	E min /B
+chordonomicon	chordonomicon	Bmin/A	B min /A
+chordonomicon	chordonomicon	Amin/C	A min /C
+chordonomicon	chordonomicon	Fs/As	F# maj /Bb
+chordonomicon	chordonomicon	Bb/F	Bb maj /F
+chordonomicon	chordonomicon	Aminadd13	A min6
+chordonomicon	chordonomicon	Amin/E	A min /E
+chordonomicon	chordonomicon	Emin/D	E min /D
+chordonomicon	chordonomicon	Dmin/F	D min /F
+chordonomicon	chordonomicon	Cmaj9	C maj7 [9]
+chordonomicon	chordonomicon	Fmaj7/C	F maj7 /C
+chordonomicon	chordonomicon	Amin7/G	A min7 /G
+chordonomicon	chordonomicon	D7/Fs	D dom7 /F#
+chordonomicon	chordonomicon	Bdim	B dim
+chordonomicon	chordonomicon	Eminadd9	E min [add9]
+chordonomicon	chordonomicon	Bdim7	B dim7
+chordonomicon	chordonomicon	Fsmin11	F# min7 [11]
+chordonomicon	chordonomicon	Bmin/Fs	B min /F#
+chordonomicon	chordonomicon	Eb/Bb	Eb maj /Bb
+chordonomicon	chordonomicon	G13	G dom7 [13]
+weimar	weimar	Bb7	Bb dom7
+weimar	weimar	Ebj7	Eb maj7
+weimar	weimar	Bb-7	Bb min7
+weimar	weimar	NC	N
+weimar	weimar	Am7b5	A m7b5
+weimar	weimar	C	C maj
+weimar	weimar	Bb6	Bb maj6
+weimar	weimar	D79b	D dom7 [b9]
+weimar	weimar	Ebj7911#	Eb maj7 [9,#11]
+weimar	weimar	Fsus7913	F dom7sus4 [13]
+weimar	weimar	Bsus	B sus4
+weimar	weimar	Fsus7	F dom7sus4
+weimar	weimar	Bb-6	Bb min6
+weimar	weimar	G+7	G dom7 [b13]
+weimar	weimar	Bb-	Bb min
+weimar	weimar	D79	D dom7 [9]
+weimar	weimar	Eo7	E dim7
+weimar	weimar	Do	D dim
+weimar	weimar	E7alt	E dom7 [b9,#9,b13]
+weimar	weimar	C79#	C dom7 [#9]
+weimar	weimar	G7913	G dom7 [13]
+weimar	weimar	C69	C maj6 [add9]
+weimar	weimar	C-/Bb	C min /Bb
+weimar	weimar	D-7911	D min7 [11]
+weimar	weimar	Eb-79	Eb min7 [9]
+weimar	weimar	F+/Ab	F aug /Ab
+weimar	weimar	Ab7911#	Ab dom7 [9,#11]
+weimar	weimar	F-7/Bb	F min7 /Bb
+weimar	weimar	F/A	F maj /A
+weimar	weimar	Gbj79	F# maj7 [9]
+weimar	weimar	Bb79b13b	Bb dom7 [b9,b13]
+weimar	weimar	F-/C	F min /C
+weimar	weimar	Ab-6/Eb	Ab min6 /Eb
+weimar	weimar	Bb-7/Eb	Bb min7 /Eb
+weimar	weimar	G79b/B	G dom7 [b9] /B
+m21	wikifonia	C	C maj
+m21	wikifonia	G7	G dom7
+m21	wikifonia	Am	A min
+m21	wikifonia	Dm7	D min7
+m21	wikifonia	Cmaj7	C maj7
+m21	wikifonia	F6	F maj6
+m21	wikifonia	Cpedal	C power
+m21	wikifonia	C9	C dom7 [9]
+m21	wikifonia	G/B	G maj /B
+m21	wikifonia	C7 add b9	C dom7 [b9]
+m21	wikifonia	F/A	F maj /A
+m21	wikifonia	C/E	C maj /E
+m21	wikifonia	Cdim	C dim
+m21	wikifonia	G7+	G dom7 [b13]
+m21	wikifonia	C/G	C maj /G
+m21	wikifonia	Fm6	F min6
+m21	wikifonia	F/C	F maj /C
+m21	wikifonia	D/F#	D maj /F#
+m21	wikifonia	G/D	G maj /D
+m21	wikifonia	Aø7	A m7b5
+m21	wikifonia	B-/F	Bb maj /F
+m21	wikifonia	C+	C aug
+m21	wikifonia	E4,G4	N
+m21	wikifonia	E-/B-	Eb maj /Bb
+m21	wikifonia	Gm9	G min7 [9]
+m21	wikifonia	B-13	Bb dom7 [13]
+m21	wikifonia	F4,A4	N
+m21	wikifonia	F#o7	F# dim7
+m21	wikifonia	A/C#	A maj /C#
+m21	wikifonia	Gsus add 7	G dom7sus4
+m21	wikifonia	A-/E-	Ab maj /Eb
+m21	wikifonia	Dsus	D sus4
+m21	wikifonia	A4,C5	N
+m21	wikifonia	D4,F4	N
+m21	wikifonia	G7/D	G dom7 /D
+m21	wikifonia	Gm7/C	G min7 /C
+m21	wikifonia	G4,B4	N
+m21	wikifonia	E/G#	E maj /Ab
+m21	wikifonia	D7/F#	D dom7 /F#
+m21	wikifonia	C4,E4	N
+abc	nottingham	G	G maj
+abc	nottingham	A7	A dom7
+abc	nottingham	Em	E min
+abc	nottingham	D/f+	D maj /F#
+abc	nottingham	G/b	G maj /B
+abc	nottingham	A7/e	A dom7 /E
+abc	nottingham	A/c+	A maj /C#
+abc	nottingham		N
+abc	nottingham	D7/a	D dom7 /A
+abc	nottingham	G4,B4	N
+abc	nottingham	D/a	D maj /A
+abc	nottingham	G/d	G maj /D
+abc	nottingham	C/e	C maj /E
+abc	nottingham	E7/g+	E dom7 /Ab
+abc	nottingham	A7/c+	A dom7 /C#
+jazzcorpus	jazz-corpus	G7	G dom7
+jazzcorpus	jazz-corpus	Dm7	D min7
+jazzcorpus	jazz-corpus	CM7	C maj7
+jazzcorpus	jazz-corpus	C	C maj
+jazzcorpus	jazz-corpus	D%7	D m7b5
+jazzcorpus	jazz-corpus	Gaug7	G dom7 [b13]
+jazzcorpus	jazz-corpus	Cm	C min
+jazzcorpus	jazz-corpus	Ebo7	Eb dim7
+jazzcorpus	jazz-corpus	Gsus4,7	G dom7sus4
+jazzcorpus	jazz-corpus	C#5,m7	C# min7
+jazzcorpus	jazz-corpus	Abb5,7	Ab dom7 [#11]
+jazzcorpus	jazz-corpus	Gb5,7	F# dom7

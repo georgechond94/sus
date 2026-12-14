@@ -1,0 +1,79 @@
+{
+ "name": "Guitar strum 8ths",
+ "description": "Down on beats, up on offbeats.",
+ "kind": "hits",
+ "steps_per_bar": 16,
+ "swing_grid": 8,
+ "strum": "alternate",
+ "steps": [
+  {
+   "step": 0,
+   "voices": "nobass",
+   "vel": 100,
+   "len": 1.8,
+   "accent": false
+  },
+  {
+   "step": 2,
+   "voices": "nobass",
+   "vel": 80,
+   "len": 1.8,
+   "accent": false
+  },
+  {
+   "step": 4,
+   "voices": "nobass",
+   "vel": 100,
+   "len": 1.8,
+   "accent": true
+  },
+  {
+   "step": 6,
+   "voices": "nobass",
+   "vel": 80,
+   "len": 1.8,
+   "accent": false
+  },
+  {
+   "step": 8,
+   "voices": "nobass",
+   "vel": 100,
+   "len": 1.8,
+   "accent": false
+  },
+  {
+   "step": 10,
+   "voices": "nobass",
+   "vel": 80,
+   "len": 1.8,
+   "accent": false
+  },
+  {
+   "step": 12,
+   "voices": "nobass",
+   "vel": 100,
+   "len": 1.8,
+   "accent": true
+  },
+  {
+   "step": 14,
+   "voices": "nobass",
+   "vel": 80,
+   "len": 1.8,
+   "accent": false
+  },
+  {
+   "step": 0,
+   "voices": "bass",
+   "vel": 96,
+   "len": 4
+  },
+  {
+   "step": 8,
+   "voices": "bass",
+   "vel": 90,
+   "len": 4
+  }
+ ],
+ "bars": 1
+}

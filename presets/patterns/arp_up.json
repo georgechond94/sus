@@ -1,0 +1,51 @@
+{
+ "name": "Arp up",
+ "kind": "arp",
+ "steps_per_bar": 16,
+ "arp": {
+  "order": "up"
+ },
+ "steps": [
+  {
+   "step": 0,
+   "vel": 96,
+   "len": 1.6
+  },
+  {
+   "step": 2,
+   "vel": 80,
+   "len": 1.6
+  },
+  {
+   "step": 4,
+   "vel": 96,
+   "len": 1.6
+  },
+  {
+   "step": 6,
+   "vel": 80,
+   "len": 1.6
+  },
+  {
+   "step": 8,
+   "vel": 96,
+   "len": 1.6
+  },
+  {
+   "step": 10,
+   "vel": 80,
+   "len": 1.6
+  },
+  {
+   "step": 12,
+   "vel": 96,
+   "len": 1.6
+  },
+  {
+   "step": 14,
+   "vel": 80,
+   "len": 1.6
+  }
+ ],
+ "bars": 1
+}

@@ -1,0 +1,33 @@
+{
+ "name": "Two-feel",
+ "description": "Bass on 1 and 3, chords on 2 and 4.",
+ "kind": "hits",
+ "steps_per_bar": 16,
+ "steps": [
+  {
+   "step": 0,
+   "voices": "bass",
+   "vel": 100,
+   "len": 7.5
+  },
+  {
+   "step": 4,
+   "voices": "nobass",
+   "vel": 84,
+   "len": 2.5
+  },
+  {
+   "step": 8,
+   "voices": "bass",
+   "vel": 96,
+   "len": 7.5
+  },
+  {
+   "step": 12,
+   "voices": "nobass",
+   "vel": 88,
+   "len": 2.5
+  }
+ ],
+ "bars": 1
+}

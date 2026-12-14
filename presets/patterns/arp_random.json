@@ -1,0 +1,52 @@
+{
+ "name": "Arp random",
+ "kind": "arp",
+ "steps_per_bar": 16,
+ "arp": {
+  "order": "random",
+  "octaves": 2
+ },
+ "steps": [
+  {
+   "step": 0,
+   "vel": 92,
+   "len": 1.6
+  },
+  {
+   "step": 2,
+   "vel": 74,
+   "len": 1.6
+  },
+  {
+   "step": 4,
+   "vel": 92,
+   "len": 1.6
+  },
+  {
+   "step": 6,
+   "vel": 74,
+   "len": 1.6
+  },
+  {
+   "step": 8,
+   "vel": 92,
+   "len": 1.6
+  },
+  {
+   "step": 10,
+   "vel": 74,
+   "len": 1.6
+  },
+  {
+   "step": 12,
+   "vel": 92,
+   "len": 1.6
+  },
+  {
+   "step": 14,
+   "vel": 74,
+   "len": 1.6
+  }
+ ],
+ "bars": 1
+}

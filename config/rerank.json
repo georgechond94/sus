@@ -1,0 +1,54 @@
+{
+ "description": "Reranker weights (docs/DESIGN.md 'Reranker score'). Features are normalised to 0..1; negative weights are penalties. Refit from ratings.jsonl once there are 200+ ratings (M9).",
+ "weights": {
+  "loglik": 1.0,
+  "voice_leading": -0.6,
+  "tension_arc": 0.5,
+  "loop_closure": 0.8,
+  "complexity_match": 0.8,
+  "surprise_match": 0.6,
+  "variety": 0.4,
+  "cliche": -0.5,
+  "memorised": -1.0,
+  "session_history": -0.4
+ },
+ "sampling": {
+  "candidates": 64,
+  "temperature": 0.9,
+  "top_p": 0.9,
+  "twist_temperature": 1.4,
+  "extra_rounds": 3
+ },
+ "surprise": {
+  "band_low": 3.454,
+  "band_high": 7.155,
+  "resolution_median": 1.627,
+  "note": "80th/97th percentiles and median of 151,266 validation chords, artifacts/model/base/best.pt"
+ },
+ "complexity_targets": [
+  0.0,
+  0.25,
+  0.5,
+  0.9,
+  1.571
+ ],
+ "repeat_rate": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0228,
+  0.0138,
+  0.078,
+  0.0278,
+  0.0402,
+  0.0667,
+  0.1404,
+  0.0734,
+  0.1928,
+  0.0744,
+  0.1592,
+  0.1153,
+  0.2241
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "name": "Guitar strum 16ths",
+ "kind": "hits",
+ "steps_per_bar": 16,
+ "swing_grid": 16,
+ "strum": "alternate",
+ "steps": [
+  {
+   "step": 0,
+   "voices": "nobass",
+   "p": 1.0,
+   "vel": 100,
+   "len": 0.9
+  },
+  {
+   "step": 1,
+   "voices": "nobass",
+   "p": 0.7,
+   "vel": 58,
+   "len": 0.9
+  },
+  {
+   "step": 2,
+   "voices": "nobass",
+   "p": 1.0,
+   "vel": 82,
+   "len": 0.9
+  },
+  {
+   "step": 3,
+   "voices": "nobass",
+   "p": 0.7,
+   "vel": 58,
+   "len": 0.9
+  },
+  {
+   "step": 4,
+   "voices": "nobass",
+   "p": 1.0,
+   "vel": 100,
+   "len": 0.9
+  },
+  {
+   "step": 5,
+   "voices": "nobass",
+   "p": 0.7,
+   "vel": 58,
+   "len": 0.9
+  },
+  {
+   "step": 6,
+   "voices": "nobass",
+   "p": 1.0,
+   "vel": 82,
+   "len": 0.9
+  },
+  {
+   "step": 7,
+   "voices": "nobass",
+   "p": 0.7,
+   "vel": 58,
+   "len": 0.9
+  },
+  {
+   "step": 8,
+   "voices": "nobass",
+   "p": 1.0,
+   "vel": 100,
+   "len": 0.9
+  },
+  {
+   "step": 9,
+   "voices": "nobass",
+   "p": 0.7,
+   "vel": 58,
+   "len": 0.9
+  },
+  {
+   "step": 10,
+   "voices": "nobass",
+   "p": 1.0,
+   "vel": 82,
+   "len": 0.9
+  },
+  {
+   "step": 11,
+   "voices": "nobass",
+   "p": 0.7,
+   "vel": 58,
+   "len": 0.9
+  },
+  {
+   "step": 12,
+   "voices": "nobass",
+   "p": 1.0,
+   "vel": 100,
+   "len": 0.9
+  },
+  {
+   "step": 13,
+   "voices": "nobass",
+   "p": 0.7,
+   "vel": 58,
+   "len": 0.9
+  },
+  {
+   "step": 14,
+   "voices": "nobass",
+   "p": 1.0,
+   "vel": 82,
+   "len": 0.9
+  },
+  {
+   "step": 15,
+   "voices": "nobass",
+   "p": 0.7,
+   "vel": 58,
+   "len": 0.9
+  },
+  {
+   "step": 0,
+   "voices": "bass",
+   "vel": 96,
+   "len": 4
+  }
+ ],
+ "bars": 1
+}

@@ -1,0 +1,92 @@
+{
+ "name": "Arp up-down",
+ "kind": "arp",
+ "steps_per_bar": 16,
+ "arp": {
+  "order": "updown",
+  "octaves": 2
+ },
+ "steps": [
+  {
+   "step": 0,
+   "vel": 92,
+   "len": 0.9
+  },
+  {
+   "step": 1,
+   "vel": 76,
+   "len": 0.9
+  },
+  {
+   "step": 2,
+   "vel": 76,
+   "len": 0.9
+  },
+  {
+   "step": 3,
+   "vel": 76,
+   "len": 0.9
+  },
+  {
+   "step": 4,
+   "vel": 92,
+   "len": 0.9
+  },
+  {
+   "step": 5,
+   "vel": 76,
+   "len": 0.9
+  },
+  {
+   "step": 6,
+   "vel": 76,
+   "len": 0.9
+  },
+  {
+   "step": 7,
+   "vel": 76,
+   "len": 0.9
+  },
+  {
+   "step": 8,
+   "vel": 92,
+   "len": 0.9
+  },
+  {
+   "step": 9,
+   "vel": 76,
+   "len": 0.9
+  },
+  {
+   "step": 10,
+   "vel": 76,
+   "len": 0.9
+  },
+  {
+   "step": 11,
+   "vel": 76,
+   "len": 0.9
+  },
+  {
+   "step": 12,
+   "vel": 92,
+   "len": 0.9
+  },
+  {
+   "step": 13,
+   "vel": 76,
+   "len": 0.9
+  },
+  {
+   "step": 14,
+   "vel": 76,
+   "len": 0.9
+  },
+  {
+   "step": 15,
+   "vel": 76,
+   "len": 0.9
+  }
+ ],
+ "bars": 1
+}
