@@ -532,7 +532,7 @@ std::vector<Chord> Composer::chords_by_root(const Request& req, std::span<const 
   std::uint64_t h = req.seed ^ 0xA11CE5ull;
   for (std::size_t i = from; i < history.size(); ++i)  // the chords the model sees
     for (int t : chord_ids(vocab_, history[i].with_duration(std::nullopt), false))
-      h = h * 1099511628211ull + static_cast<std::uint64_t>(t);
+      h = h * std::uint64_t{1099511628211u} + static_cast<std::uint64_t>(t);
   Rng rng{h};
   auto is_qual = [](int t) {
     return t >= tok::kQual0 && t < tok::kQual0 + kNumQualities &&

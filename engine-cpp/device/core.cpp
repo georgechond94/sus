@@ -1217,7 +1217,13 @@ std::filesystem::path DeviceCore::reset_taste() {
   if (!ratings_path_.empty() && std::filesystem::exists(ratings_path_)) {
     char stamp[32];
     const std::time_t now = std::time(nullptr);
-    std::strftime(stamp, sizeof stamp, "%Y%m%d-%H%M%S", std::localtime(&now));
+    std::tm local{};
+#if defined(_WIN32)
+    localtime_s(&local, &now);
+#else
+    localtime_r(&now, &local);
+#endif
+    std::strftime(stamp, sizeof stamp, "%Y%m%d-%H%M%S", &local);
     archived = ratings_path_.parent_path() / ("ratings-" + std::string(stamp) + ".jsonl");
     for (int k = 2; std::filesystem::exists(archived); ++k)  // two resets in one second
       archived = ratings_path_.parent_path() /

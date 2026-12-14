@@ -6,6 +6,7 @@ Usage: python -m ml.device.package_check <path to the unpacked sus folder>
 from __future__ import annotations
 
 import json
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -51,7 +52,7 @@ def problems(root: Path) -> list[str]:
     if card.is_file():
         json.loads(card.read_text())  # parses
     binary = root / "sus~.mxo/Contents/MacOS/sus~"
-    if binary.is_file():
+    if binary.is_file() and shutil.which("lipo") and shutil.which("codesign"):  # macOS only
         archs = subprocess.run(
             ["lipo", "-archs", str(binary)], capture_output=True, text=True, check=False
         ).stdout.split()
