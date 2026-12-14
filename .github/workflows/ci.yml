@@ -2,6 +2,7 @@ name: CI
 
 on:
   push:
+    branches: ["**"]  # not tags: a release tag's commit was already tested on its branch
   pull_request:
 
 concurrency:
