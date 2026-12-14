@@ -108,6 +108,14 @@ if(CHORDGEN_BUILD_TESTS)
     tests/test_host_clock.cpp
     tests/test_base64.cpp)
   target_link_libraries(chordgen_tests PRIVATE chordgen_engine Catch2::Catch2WithMain chordgen_warnings)
+  # Tests and tools keep a DeviceCore (1.8 MB) or a Player's triple buffer (1.5 MB) on the main
+  # thread's stack: fine with 8 MB on macOS and Linux, an overflow with Windows' 1 MB default.
+  # The device itself allocates them on the heap, and its own threads stay well under 512 KB.
+  if(MSVC)
+    foreach(t chordgen_tests chordgen_device_smoke chordgen_device_bench chordgen_model_parity)
+      target_link_options(${t} PRIVATE /STACK:16777216)
+    endforeach()
+  endif()
   target_compile_definitions(chordgen_tests PRIVATE
     $<$<CXX_COMPILER_ID:MSVC>:_CRT_SECURE_NO_WARNINGS>
     CHORDGEN_GOLDEN_DIR="${CMAKE_CURRENT_SOURCE_DIR}/../tests/golden"

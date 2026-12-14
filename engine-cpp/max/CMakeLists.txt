@@ -28,12 +28,15 @@ target_include_directories(chordgen_tilde SYSTEM PRIVATE
 target_include_directories(chordgen_tilde PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/..)
 target_link_libraries(chordgen_tilde PRIVATE chordgen_engine chordgen_warnings)
 # Max's API registers methods by casting them to its generic `method` type; newer clangs flag
-# every such cast under -Wcast-function-type-strict.
+# every such cast (-Wcast-function-type-strict, then -Wcast-function-type-mismatch).
 include(CheckCXXCompilerFlag)
-check_cxx_compiler_flag(-Wno-cast-function-type-strict HAS_NO_CAST_STRICT)
-if(HAS_NO_CAST_STRICT)
-  target_compile_options(chordgen_tilde PRIVATE -Wno-cast-function-type-strict)
-endif()
+foreach(flag cast-function-type cast-function-type-strict cast-function-type-mismatch)
+  string(MAKE_C_IDENTIFIER "HAS_NO_${flag}" var)
+  check_cxx_compiler_flag(-Wno-${flag} ${var})
+  if(${var})
+    target_compile_options(chordgen_tilde PRIVATE -Wno-${flag})
+  endif()
+endforeach()
 if(APPLE)
   # Max resolves its API at load time (the SDK's linker list of undefined symbols).
   file(STRINGS "${max_sdk_base_SOURCE_DIR}/script/max-linker-flags.txt" C74_LINKER_FLAGS)
