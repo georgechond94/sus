@@ -19,28 +19,50 @@ void touch(const fs::path& p) {
 TEST_CASE("paths: bundled data wins, else the user folder; user files always there", "[paths]") {
   const auto root = chordgen::test::temp_dir() / "paths";
   fs::remove_all(root);
-  const auto home = root / "home";
+  const auto app_data = root / "AppData";
   const auto pack = root / "Downloads/sus";
-  const auto module = pack / "sus~.mxo/Contents/MacOS/sus~";
-  const auto user = home / "Library/Application Support/sus";
-  CHECK(user_folder(home) == user);
-  CHECK(data_folder(home, module).empty());  // nothing installed anywhere
-  touch(user / "markov.json");               // a developer install
-  CHECK(data_folder(home, module) == user);
-  touch(pack / "sus-data/markov.json");  // a packaged device
-  CHECK(data_folder(home, module) == pack / "sus-data");
-  CHECK(data_folder(home, {}) == user);  // no module path known
-  fs::remove(user / "markov.json");
-  CHECK(data_folder({}, module) == pack / "sus-data");
+  const auto user = app_data / "sus";
+  CHECK(user_folder(app_data) == user);
+  // The external's binary on each platform: inside the macOS bundle, or the bare .mxe64.
+  for (const auto& module : {pack / "sus~.mxo/Contents/MacOS/sus~", pack / "sus~.mxe64"}) {
+    INFO(module.string());
+    CHECK(package_folder(module) == pack);
+    fs::remove_all(root);
+    CHECK(data_folder(app_data, module).empty());  // nothing installed anywhere
+    touch(user / "markov.json");                   // a developer install
+    CHECK(data_folder(app_data, module) == user);
+    touch(pack / "sus-data/markov.json");  // a packaged device
+    CHECK(data_folder(app_data, module) == pack / "sus-data");
+    CHECK(data_folder(app_data, {}) == user);  // no module path known
+    fs::remove(user / "markov.json");
+    CHECK(data_folder({}, module) == pack / "sus-data");
+  }
+  // A folder that merely ends in MacOS is not a bundle.
+  CHECK(package_folder(root / "MacOS/sus~.mxe64") == root / "MacOS");
   CHECK(user_folder({}).empty());
   fs::remove_all(root);
 }
 
+TEST_CASE("paths: the platform's app data and music folders", "[paths]") {
+  const auto app = app_data_folder();
+  const auto music = music_folder();
+  REQUIRE_FALSE(app.empty());  // HOME or APPDATA is always set where tests run
+  REQUIRE_FALSE(music.empty());
+  CHECK(music.filename() == "sus");
+  CHECK(music.parent_path().filename() == "Music");
+#if defined(_WIN32)
+  CHECK(app.is_absolute());
+#else
+  CHECK(app.filename() == "Application Support");
+  CHECK(app.parent_path().filename() == "Library");
+#endif
+}
+
 TEST_CASE("paths: ratings and favourites from the chordgen days are adopted once", "[paths]") {
-  const auto home = chordgen::test::temp_dir() / "adopt_home";
+  const auto home = chordgen::test::temp_dir() / "adopt_app_data";
   fs::remove_all(home);
-  const auto old = home / "Library/Application Support/chordgen";
-  const auto now = home / "Library/Application Support/sus";
+  const auto old = home / "chordgen";
+  const auto now = home / "sus";
   CHECK(adopt_old_user_files(home) == 0);  // nothing to adopt
   touch(old / "ratings.jsonl");
   touch(old / "favourites.jsonl");

@@ -22,9 +22,10 @@ MIDI out only, so it works with any synth, piano or sampler.
 
 ## Install
 
-Download `sus-<version>-macos.zip` from [Releases](../../releases) and follow the
-[user guide](docs/USER-GUIDE.md) (it's also the README inside the zip). You need macOS and
-Ableton Live 12 with Max for Live. A Windows build is on the way.
+Download `sus-<version>-macos.zip` or `sus-<version>-windows.zip` from
+[Releases](../../releases) and follow the [user guide](docs/USER-GUIDE.md) (it's also the
+README inside the zip). You need macOS or Windows (64-bit) and Ableton Live 12 with Max for
+Live.
 
 ## Build from source
 

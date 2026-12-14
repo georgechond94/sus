@@ -1,8 +1,9 @@
 name: Release
 
-# Push a version tag (git tag v0.1.0 && git push origin v0.1.0) to build the device and publish
-# a GitHub release with sus-<version>-macos.zip. Run it by hand (Actions > Release > Run
-# workflow) to build and check the zip without publishing.
+# Push a version tag (git tag v0.1.0 && git push origin v0.1.0) to build the device for macOS
+# and Windows and publish a GitHub release with sus-<version>-macos.zip and
+# sus-<version>-windows.zip. Run it by hand (Actions > Release > Run workflow) to build and
+# check both zips without publishing: they are kept as workflow artifacts.
 #
 # The trained model is not in the repository: it comes from the sus-model-*.tar.gz asset of the
 # release tagged MODEL_TAG (see docs/TRAINING.md). Bump MODEL_TAG when a new model is released.
@@ -19,9 +20,48 @@ permissions:
   contents: write
 
 jobs:
+  version:
+    name: Version
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: v
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+          else
+            echo "version=$(sed -n 's/^version = "\(.*\)"/\1/p' pyproject.toml)-dev" >> "$GITHUB_OUTPUT"
+          fi
+
+  # The device (sus.amxd) and its scripts are the same on every platform. They are written from
+  # the engine's parameter list, which needs the engine's Python module: built here, on Linux.
+  device:
+    name: Device file
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - uses: seanmiddleditch/gha-setup-ninja@v6
+      - run: uv sync --locked
+      - name: Build the device file
+        run: |
+          make py-engine
+          uv run python -m ml.device.amxd device/sus.amxd
+      - uses: actions/upload-artifact@v4
+        with:
+          name: device
+          path: device/
+
   macos:
     name: Package (macOS)
+    needs: version
     runs-on: macos-latest
+    env:
+      VERSION: ${{ needs.version.outputs.version }}
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
@@ -31,42 +71,102 @@ jobs:
         run: |
           brew list ninja >/dev/null 2>&1 || brew install ninja
           uv sync --locked
-      - name: Version
-        id: version
-        run: |
-          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
-            echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
-          else
-            echo "version=$(sed -n 's/^version = "\(.*\)"/\1/p' pyproject.toml)-dev" >> "$GITHUB_OUTPUT"
-          fi
       - name: Model
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download "$MODEL_TAG" --pattern 'sus-model-*.tar.gz' --dir /tmp/model
-          tar -xzf /tmp/model/sus-model-*.tar.gz
+          gh release download "$MODEL_TAG" --pattern 'sus-model-*.tar.gz' --dir "$RUNNER_TEMP/model"
+          tar -xzf "$RUNNER_TEMP"/model/sus-model-*.tar.gz
           test -f artifacts/export/model/weights.bin
       - name: Build the package
         run: |
           cmake -S engine-cpp -B engine-cpp/build -G Ninja -DCMAKE_BUILD_TYPE=Release
-          make package VERSION=${{ steps.version.outputs.version }}
+          make package VERSION="$VERSION"
       - name: Check it from a fresh unzip
-        run: make package-check VERSION=${{ steps.version.outputs.version }}
-      - name: Keep the zip (manual runs)
-        if: github.event_name == 'workflow_dispatch'
-        uses: actions/upload-artifact@v4
+        run: make package-check VERSION="$VERSION"
+      - uses: actions/upload-artifact@v4
         with:
-          name: sus-${{ steps.version.outputs.version }}-macos
-          path: dist/sus-${{ steps.version.outputs.version }}-macos.zip
+          name: sus-macos
+          path: dist/sus-${{ env.VERSION }}-macos.zip
+
+  windows:
+    name: Package (Windows)
+    needs: [version, device]
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    env:
+      VERSION: ${{ needs.version.outputs.version }}
+    steps:
+      - name: Keep line endings as committed (the shipped text files match macOS byte for byte)
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+      - uses: ilammy/msvc-dev-cmd@v1  # MSVC on PATH for Ninja
+      - uses: seanmiddleditch/gha-setup-ninja@v6
+      - uses: actions/setup-python@v5  # the packager and checker are standard library only
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: device
+          path: device
+      - name: Model
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "$MODEL_TAG" --pattern 'sus-model-*.tar.gz' --dir "$RUNNER_TEMP/model"
+          tar --force-local -xzf "$RUNNER_TEMP"/model/sus-model-*.tar.gz  # C:\ is not a host
+          test -f artifacts/export/model/weights.bin
+      - name: Build the external (sus~.mxe64)
+        run: |
+          cmake -S engine-cpp/max -B engine-cpp/build-max -G Ninja -DCMAKE_BUILD_TYPE=Release
+          cmake --build engine-cpp/build-max
+      - name: Build the package
+        run: |
+          python -m ml.device.package dist/sus --external "engine-cpp/build-max/sus~.mxe64" \
+            --device-dir device --zip "dist/sus-$VERSION-windows.zip"
+      - name: Check it from a fresh unzip
+        run: |
+          python -m zipfile -e "dist/sus-$VERSION-windows.zip" dist/check
+          python -m ml.device.package_check dist/check/sus
+          cmake -S engine-cpp -B engine-cpp/build -G Ninja -DCMAKE_BUILD_TYPE=Release
+          cmake --build engine-cpp/build --target chordgen_device_smoke
+          engine-cpp/build/chordgen_device_smoke dist/check/sus/sus-data 4 3 | head -3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sus-windows
+          path: dist/sus-${{ env.VERSION }}-windows.zip
+
+  publish:
+    name: Compare and publish
+    needs: [version, macos, windows]
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ needs.version.outputs.version }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sus-*
+          merge-multiple: true
+          path: dist
+      - name: Both platforms ship the same device, scripts and data
+        run: |
+          cd dist
+          unzip -q "sus-$VERSION-macos.zip" -d mac
+          unzip -q "sus-$VERSION-windows.zip" -d win
+          diff -r -x 'sus~.mxo' -x 'sus~.mxe64' mac/sus win/sus
+          echo "identical apart from the external"
       - name: Publish the release
         if: startsWith(github.ref, 'refs/tags/v')
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
-          zip="dist/sus-${{ steps.version.outputs.version }}-macos.zip"
+          files=(dist/sus-$VERSION-macos.zip dist/sus-$VERSION-windows.zip)
           if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
-            gh release upload "$GITHUB_REF_NAME" "$zip" --clobber
+            gh release upload "$GITHUB_REF_NAME" "${files[@]}" --clobber
           else
-            gh release create "$GITHUB_REF_NAME" "$zip" --title "sus ${{ steps.version.outputs.version }}" \
+            gh release create "$GITHUB_REF_NAME" "${files[@]}" --title "sus $VERSION" \
               --generate-notes
           fi

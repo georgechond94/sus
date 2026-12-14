@@ -782,7 +782,8 @@ def build_patcher() -> dict[str, Any]:
             "boxes": p.boxes,
             "lines": p.lines,
             "dependency_cache": [
-                {"name": "sus~.mxo", "type": "iLaX"},
+                {"name": "sus~.mxo", "type": "iLaX"},  # macOS
+                {"name": "sus~.mxe64", "type": "iLaX"},  # Windows
                 *({"name": f, "type": "TEXT"} for f in SCRIPTS),
             ],
             "latency": 0,

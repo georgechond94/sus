@@ -289,6 +289,7 @@ def test_the_scripts_ship_next_to_the_device() -> None:
     for script in SCRIPTS:
         assert (js / script).is_file()
         assert script in deps
+    assert {"sus~.mxo", "sus~.mxe64"} <= deps  # the external, on either platform
 
 
 def test_the_panel_fits_the_device_and_nothing_visible_overlaps() -> None:

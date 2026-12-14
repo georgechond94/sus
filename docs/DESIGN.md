@@ -493,7 +493,7 @@ Some docs refer to these by number.
 
 | # | Decision | Answer |
 | --- | --- | --- |
-| 1 | Primary OS | macOS first; Windows next |
+| 1 | Primary OS | macOS and Windows packages from every release (ADR 0033) |
 | 2 | Licensing | Open source: code under MIT; the trained model under CC BY-NC-SA 4.0, because of its training data (see [MODEL_LICENSE.md](../MODEL_LICENSE.md)) |
 | 3 | Gated sources | Only openly downloadable sources; anything needing an account is skipped |
 | 4 | Cloud GPU training | None needed: the model trains locally in about 9 hours on an M3 Pro |

@@ -6,9 +6,10 @@
 // <id> <value>, lock <i> <0|1>, bass <i> <-1..3>, shift <i> <n>, length <i> <sixteenths>, dump,
 // restore <base64 state>. Out (right): chords/locks/lengths/fallback/model for the UI, and "state
 // <base64>" whenever the progression or an edit changes, for the device's blob pattr (saved with
-// the Live set). The model and tables come from a "sus-data" folder next to sus~.mxo
-// (a packaged device), else ~/Library/Application Support/sus (a developer install); the
-// user's ratings and favourites always live in the latter (device/paths.hpp, ADR 0030).
+// the Live set). The model and tables come from a "sus-data" folder next to the external
+// (sus~.mxo on macOS, sus~.mxe64 on Windows: a packaged device), else the user folder
+// (~/Library/Application Support/sus or %APPDATA%\sus: a developer install); the user's ratings
+// and favourites always live in the latter (device/paths.hpp, ADR 0030, 0033).
 
 // Max's API registers methods by casting them to its generic `method` type. Newer clangs flag
 // every such cast, and a later -Wextra on the command line would undo a -Wno- flag, so the
@@ -20,8 +21,15 @@
 #pragma clang diagnostic ignored "-Wcast-function-type-mismatch"
 #endif
 
+#if defined(_WIN32)
+#define NOMINMAX
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#else
 #include <dlfcn.h>
+#endif
 
+#include <algorithm>
 #include <array>
 #include <atomic>
 #include <cmath>
@@ -100,17 +108,38 @@ static double host_tempo(const t_chordgen* x) {
 
 static t_class* s_class = nullptr;
 
-// This external's own binary (.../sus~.mxo/Contents/MacOS/sus~), to find the data
-// packaged beside it (ADR 0030).
+// This external's own binary (.../sus~.mxo/Contents/MacOS/sus~ or .../sus~.mxe64), to find
+// the data packaged beside it (ADR 0030).
 static std::filesystem::path module_path() {
+#if defined(_WIN32)
+  HMODULE self = nullptr;
+  if (!GetModuleHandleExW(
+          GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
+          reinterpret_cast<LPCWSTR>(&module_path), &self))
+    return {};
+  std::wstring buf(MAX_PATH, L'\0');
+  for (;;) {
+    const DWORD n = GetModuleFileNameW(self, buf.data(), static_cast<DWORD>(buf.size()));
+    if (n == 0) return {};
+    if (n < buf.size()) return std::filesystem::path(buf.substr(0, n));
+    buf.resize(buf.size() * 2);  // a long path: try again with room
+  }
+#else
   Dl_info info{};
   if (dladdr(reinterpret_cast<const void*>(&module_path), &info) == 0 || !info.dli_fname) return {};
   return info.dli_fname;
+#endif
 }
 
-static std::filesystem::path home_folder() {
-  const char* home = std::getenv("HOME");
-  return home ? std::filesystem::path(home) : std::filesystem::path();
+// Paths to and from the UTF-8 that Max's console and our chord names use. On Windows a plain
+// std::string path is read in the ANSI code page, which garbles names like "Cø7".
+static std::string utf8(const std::filesystem::path& p) {
+  const auto u = p.u8string();
+  return {u.begin(), u.end()};
+}
+
+static std::filesystem::path from_utf8(const std::string& s) {
+  return std::filesystem::path(std::u8string(s.begin(), s.end()));
 }
 
 // ---- Audio ----------------------------------------------------------------------------------
@@ -538,24 +567,35 @@ static void cg_clip(t_chordgen* x) {
 // "midifile": the progression as a .mid file in ~/Music/sus, at the song's tempo.
 static void cg_midifile(t_chordgen* x) {
   if (!x->core) return;
-  const char* home = std::getenv("HOME");
+  const auto dir = dev::music_folder();
   const auto snap = x->core->snapshot();
-  if (!home || snap.chords.empty()) {
+  if (dir.empty() || snap.chords.empty()) {
     cg_notice(x, "nothing to save yet");
     return;
   }
   std::string name = progression_name(snap, "-");
   for (char& ch : name)
-    if (ch == '/' || ch == ':') ch = '_';  // a slash chord in a file name
+    if (ch == '/' || ch == '\\' || ch == ':' || ch == '*' || ch == '?' || ch == '"' || ch == '<' ||
+        ch == '>' || ch == '|')
+      ch = '_';  // a slash chord, or a character Windows forbids in file names
   char stamp[32];
   const std::time_t now = std::time(nullptr);
-  std::strftime(stamp, sizeof stamp, "%Y%m%d-%H%M%S", std::localtime(&now));
-  const auto dir = std::filesystem::path(home) / "Music" / "sus";
-  const auto path = dir / (std::string("sus-") + stamp + "-" + name.substr(0, 80) + ".mid");
+  std::tm local{};
+#if defined(_WIN32)
+  localtime_s(&local, &now);
+#else
+  localtime_r(&now, &local);
+#endif
+  std::strftime(stamp, sizeof stamp, "%Y%m%d-%H%M%S", &local);
+  std::size_t cut = std::min<std::size_t>(name.size(), 80);
+  while (cut > 0 && cut < name.size() && (static_cast<unsigned char>(name[cut]) & 0xC0) == 0x80)
+    --cut;  // not inside a multi-byte character
+  const auto path =
+      dir / from_utf8(std::string("sus-") + stamp + "-" + name.substr(0, cut) + ".mid");
   try {
     std::filesystem::create_directories(dir);
     x->core->write_midi(path, host_tempo(x));
-    cg_notice(x, "saved " + path.string());
+    cg_notice(x, "saved " + utf8(path));
   } catch (const std::exception& e) {
     cg_notice(x, std::string("could not save: ") + e.what());
   }
@@ -590,9 +630,9 @@ static void cg_resettaste(t_chordgen* x) {
   if (!x->core) return;
   try {
     const auto archived = x->core->reset_taste();
-    cg_notice(x, archived.empty() ? "no ratings yet: the model is already unbiased"
-                                  : "your taste was reset (ratings kept in " +
-                                        archived.filename().string() + ")");
+    cg_notice(x, archived.empty()
+                     ? "no ratings yet: the model is already unbiased"
+                     : "your taste was reset (ratings kept in " + utf8(archived.filename()) + ")");
   } catch (const std::exception& e) {
     cg_notice(x, std::string("could not reset: ") + e.what());
   }
@@ -644,9 +684,10 @@ static void* cg_new(t_symbol*, long, t_atom*) {
   x->shown_favs = nullptr;  // none sent yet
   x->live_tempo = new std::atomic<double>(-1.0);
   x->core = nullptr;
-  const auto folder = dev::data_folder(home_folder(), module_path());
-  const auto user = dev::user_folder(home_folder());
-  if (const int n = dev::adopt_old_user_files(home_folder()); n > 0)
+  const auto app_data = dev::app_data_folder();
+  const auto folder = dev::data_folder(app_data, module_path());
+  const auto user = dev::user_folder(app_data);
+  if (const int n = dev::adopt_old_user_files(app_data); n > 0)
     object_post(reinterpret_cast<t_object*>(x),
                 "sus: kept your %d rating and favourite files "
                 "from chordgen",
@@ -662,13 +703,13 @@ static void* cg_new(t_symbol*, long, t_atom*) {
   }
   if (folder.empty()) {
     object_error(reinterpret_cast<t_object*>(x),
-                 "sus data not found: keep the sus-data folder next to sus~.mxo "
+                 "sus data not found: keep the sus-data folder next to the sus~ external "
                  "(see the README)");
   } else {
     try {
       x->core = new dev::DeviceCore(res);
     } catch (const std::exception& e) {
-      object_error(reinterpret_cast<t_object*>(x), "cannot load %s: %s", folder.string().c_str(),
+      object_error(reinterpret_cast<t_object*>(x), "cannot load %s: %s", utf8(folder).c_str(),
                    e.what());
     }
   }
@@ -679,7 +720,7 @@ static void* cg_new(t_symbol*, long, t_atom*) {
         x->core ? x->core->param(static_cast<dev::P>(i)) : 0.0f;
   if (x->core && !x->core->snapshot().model_loaded)
     object_warn(reinterpret_cast<t_object*>(x), "no model in %s: using the Markov fallback",
-                (folder / "model").string().c_str());
+                utf8(folder / "model").c_str());
   clock_fdelay(x->ui_clock, 100.0);
   return x;
 }

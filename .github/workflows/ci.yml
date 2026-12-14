@@ -54,6 +54,30 @@ jobs:
       - name: Test
         run: ctest --test-dir build -C Release --output-on-failure
 
+  max-external-windows:
+    name: Max external (Windows)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ilammy/msvc-dev-cmd@v1
+      - uses: seanmiddleditch/gha-setup-ninja@v6
+      - uses: hendrikmuhs/ccache-action@v1.2
+        with:
+          key: max-external-windows
+          max-size: 500M
+      - name: Configure
+        run: >
+          cmake -S engine-cpp/max -B build-max -G Ninja -DCMAKE_BUILD_TYPE=Release
+          -DCMAKE_C_COMPILER_LAUNCHER=ccache -DCMAKE_CXX_COMPILER_LAUNCHER=ccache
+      - name: Build
+        run: cmake --build build-max
+      - name: Check the DLL
+        shell: bash
+        run: |
+          test -f "build-max/sus~.mxe64"
+          dumpbin //headers "build-max/sus~.mxe64" | grep -q "8664 machine (x64)"
+          dumpbin //exports "build-max/sus~.mxe64" | grep -qw ext_main
+
   max-external:
     name: Max external (macOS)
     runs-on: macos-latest

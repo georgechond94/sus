@@ -8,12 +8,14 @@ with any synth, piano or sampler.
 
 ## What you need
 
-- macOS (Apple silicon or Intel).
+- macOS (Apple silicon or Intel), or Windows 10 or 11 (64-bit).
 - Ableton Live 12 Suite, or Live 12 Standard with Max for Live.
 - Writing into the Arrangement with **→ Clip** needs Live 12.1 or later. Session clips work in
   any Live 12.
 
 ## Install
+
+### macOS
 
 1. **Download** `sus-…-macos.zip` from the
    [Releases page](https://github.com/georgechond94/sus/releases) and unzip it. You get a
@@ -30,8 +32,24 @@ with any synth, piano or sampler.
    `~/Music/Ableton/User Library/Presets/MIDI Effects/Max MIDI Effect/`. Any folder that Live's
    browser shows under Places also works. Keep the folder's contents together: the device finds
    its model in `sus-data`, next to it.
-4. In Live's browser, open **User Library › Presets › MIDI Effects › Max MIDI Effect ›
-   sus** and drag **sus.amxd** onto a MIDI track, before the instrument.
+4. Continue with [Add it to a track](#add-it-to-a-track).
+
+### Windows
+
+1. **Download** `sus-…-windows.zip` from the
+   [Releases page](https://github.com/georgechond94/sus/releases).
+2. **Unblock it first.** Right-click the zip, choose **Properties**, tick **Unblock** if it's
+   shown, and press OK. Then right-click › **Extract All**. You get a folder called `sus`.
+3. **Move the whole `sus` folder** into Live's User Library:
+   `Documents\Ableton\User Library\Presets\MIDI Effects\Max MIDI Effect\`. Any folder that
+   Live's browser shows under Places also works. Keep the folder's contents together: the device
+   finds its model in `sus-data`, next to it.
+4. Continue with [Add it to a track](#add-it-to-a-track).
+
+### Add it to a track
+
+In Live's browser, open **User Library › Presets › MIDI Effects › Max MIDI Effect › sus**
+and drag **sus.amxd** onto a MIDI track, before the instrument.
 
 To update, replace the folder with the new one. Your ratings and favourites live elsewhere (see
 [Your files](#your-files)), so an update keeps them.
@@ -58,7 +76,8 @@ To update, replace the folder with the new one. Your ratings and favourites live
   - **Arrangement view:** it goes on the selected MIDI track, at the playhead's bar.
   - It never overwrites a clip. Put the clip on another track: on the track sus is on, its notes
     would play sus's own keys.
-- **.mid** saves a MIDI file to `~/Music/sus/`, at the song's tempo.
+- **.mid** saves a MIDI file to your Music folder, in `sus` (see [Your files](#your-files)),
+  at the song's tempo.
 - **Names / Roman** chooses whether the cards show chord names or Roman numerals first.
 
 **Middle: cards and keyboard**
@@ -135,21 +154,25 @@ are kept when you reset your taste.
 
 ## Your files
 
-Everything the device writes about you stays on your Mac, in
-`~/Library/Application Support/sus/`:
+Everything the device writes about you stays on your computer, in
+`~/Library/Application Support/sus/` on macOS or `%APPDATA%\sus\` on Windows (paste that
+into Explorer's address bar):
 
 - `ratings.jsonl`: your Like / Nah / Keep ratings. Archived copies are named
   `ratings-<date>.jsonl`.
 - `favourites.jsonl`: your favourites.
 
-MIDI files go to `~/Music/sus/`.
+MIDI files go to `~/Music/sus/` on macOS, or `Music\sus` in your user folder on Windows.
 
 ## Troubleshooting
 
 - **"sus~.mxo can't be opened" or the device is blank:** run the `xattr` command from
   Install step 2 on the folder, then restart Live.
-- **"sus data not found"** in Live's Max window: `sus-data` isn't next to
-  `sus~.mxo`. Put the whole folder back together.
+- **Windows: the device is blank or says `sus~` can't be found:** the zip was extracted
+  without unblocking it. Delete the folder, unblock the zip (Install step 2) and extract it
+  again, then restart Live.
+- **"sus data not found"** in Live's Max window: `sus-data` isn't next to the external
+  (`sus~.mxo` or `sus~.mxe64`). Put the whole folder back together.
 - **No sound:** check that an instrument sits after sus on the track, and that the track
   is armed or set to monitor In.
 - **Stuck notes:** press A1 (panic), or turn the device off and on.
@@ -159,4 +182,5 @@ MIDI files go to `~/Music/sus/`.
 ## Uninstall
 
 Delete the `sus` folder from the User Library. To also forget your ratings and
-favourites, delete `~/Library/Application Support/sus/`.
+favourites, delete `~/Library/Application Support/sus/` (macOS) or `%APPDATA%\sus\`
+(Windows).

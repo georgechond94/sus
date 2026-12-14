@@ -118,18 +118,10 @@ VERSION ?= $(shell sed -n 's/^version = "\(.*\)"/\1/p' pyproject.toml)
 PKG_DIR := dist/sus
 PKG_ZIP := dist/sus-$(VERSION)-macos.zip
 package: device ## Build the drag-in device folder and zip (dist/): device, external, scripts, data, README
-	@test -f "$(MODEL)/weights.bin" || { echo "no exported model in $(MODEL): run make export"; exit 1; }
-	rm -rf dist && mkdir -p "$(PKG_DIR)/sus-data/patterns"
-	cp -R "$(DEVICE_DIR)/sus~.mxo" "$(DEVICE_DIR)/sus.amxd" $(DEVICE_DIR)/sus_*.js "$(PKG_DIR)/"
-	cp -R "$(MODEL)" "$(PKG_DIR)/sus-data/model"
-	cp artifacts/export/markov.json artifacts/rhythm_patterns.json "$(PKG_DIR)/sus-data/"
-	cp presets/patterns/*.json "$(PKG_DIR)/sus-data/patterns/"
-	cp docs/USER-GUIDE.md "$(PKG_DIR)/README.md"
-	cp docs/THIRD-PARTY.md "$(PKG_DIR)/THIRD-PARTY.md"
-	cp LICENSE "$(PKG_DIR)/LICENSE"
-	cp MODEL_LICENSE.md "$(PKG_DIR)/MODEL_LICENSE.md"
+	rm -rf dist
+	uv run python -m ml.device.package "$(PKG_DIR)" --external "$(DEVICE_DIR)/sus~.mxo" \
+		--device-dir "$(DEVICE_DIR)" --model "$(MODEL)"
 	codesign --force --deep --sign - "$(PKG_DIR)/sus~.mxo"
-	find "$(PKG_DIR)" -name .DS_Store -delete
 	cd dist && ditto -c -k --keepParent --norsrc sus "sus-$(VERSION)-macos.zip"
 	@ls -la $(PKG_ZIP)
 
